@@ -87,6 +87,22 @@ mark{background:#fde68a;border-radius:3px}
 .menu button{display:block;width:100%;text-align:start;border:0;background:none;padding:9px 10px;border-radius:8px;font-size:15px}
 .menu button:hover{background:var(--bg)}
 #printArea{display:none}
+
+/* subject colors */
+.topbar{border-bottom:3px solid var(--c,var(--line))}
+.row{border-inline-start:6px solid var(--c,var(--line))}
+.row .num{background:color-mix(in srgb,var(--c,#0f5f5a) 14%,#fff);color:var(--c,var(--accent))}
+.row.done .num{background:var(--done);color:#fff}
+.subjhead h2{color:var(--c,var(--ink))}
+.bar>i{background:var(--c,var(--accent))}
+.lessonbar{border-top:4px solid var(--c,var(--line))}
+article.lesson{border-top:7px solid var(--c,var(--line))}
+article.lesson.md h1,article.lesson.md h2{color:var(--c,var(--accent))}
+article.lesson.md blockquote{background:color-mix(in srgb,var(--c,#0f5f5a) 10%,#fff);border-inline-start-color:var(--c,var(--accent))}
+.panel{border-top:4px solid color-mix(in srgb,var(--c,#0f5f5a) 50%,#fff)}
+.chip.on{background:var(--c,var(--accent));border-color:var(--c,var(--accent))}
+.btn.primary{background:var(--c,var(--accent));border-color:var(--c,var(--accent))}
+.tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:99px;background:var(--c);color:#fff;margin-inline-end:6px}
 @media (max-width:600px){
   body{font-size:16px}
   .brand small{display:none}
@@ -157,9 +173,11 @@ function renderMd(md){
 const $app=document.getElementById('app');
 function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),2200)}
 function go(h){location.hash=h}
+function setColor(c){if(c)document.body.style.setProperty('--c',c);else document.body.style.removeProperty('--c')}
 
 /* ---------- views ---------- */
 function viewHome(){
+  setColor(null);
   let D=0,T=0; SUBJECTS.forEach(s=>{const x=stats(s);D+=x.d;T+=x.t});
   const p=T?Math.round(D*100/T):0;
   $app.innerHTML=`
@@ -178,6 +196,7 @@ function viewHome(){
 let filter='all';
 function viewSubject(id){
   const s=subjById(id); if(!s) return go('#/');
+  setColor(s.color);
   const x=stats(s);
   const rows=s.lessons.filter(l=>{const d=!!state.done[lid(s.id,l.n)];return filter==='all'||(filter==='done'?d:!d)});
   $app.innerHTML=`
@@ -204,6 +223,7 @@ function toggleDone(sid,n){const k=lid(sid,n); if(state.done[k]) delete state.do
 
 async function viewLesson(sid,n){
   const s=subjById(sid); if(!s) return go('#/');
+  setColor(s.color);
   const i=s.lessons.findIndex(l=>String(l.n)===String(n)); if(i<0) return go('#/s/'+sid);
   const l=s.lessons[i], k=lid(sid,l.n);
   $app.innerHTML='<div class="empty">جاري التحميل…</div>';
@@ -239,11 +259,12 @@ async function viewLesson(sid,n){
 }
 
 function viewNotes(){
+  setColor(null);
   const items=[];SUBJECTS.forEach(s=>s.lessons.forEach(l=>{const t=(state.notes[lid(s.id,l.n)]||'').trim();if(t)items.push({s,l,t})}));
   $app.innerHTML=`<div class="crumbs"><a onclick="go('#/')">الرئيسية</a> ‹ كل ملاحظاتي</div>
   <h2>📝 كل ملاحظاتي (${items.length})</h2>
   <div class="list">${items.length?items.map(({s,l,t})=>`
-    <div class="row" onclick="go('#/l/${s.id}/${l.n}')"><div class="num">${s.icon}</div>
+    <div class="row" style="--c:${s.color}" onclick="go('#/l/${s.id}/${l.n}')"><div class="num">${s.icon}</div>
     <div class="t"><b dir="auto">${esc(l.title)}</b><span dir="auto" style="white-space:pre-wrap">${esc(t.slice(0,220))}${t.length>220?'…':''}</span></div></div>`).join(''):'<div class="empty">لم تكتب ملاحظات بعد</div>'}</div>`;
 }
 
@@ -251,6 +272,7 @@ function viewNotes(){
 let searchTimer;
 document.getElementById('q').addEventListener('input',e=>{clearTimeout(searchTimer);const v=e.target.value.trim();searchTimer=setTimeout(()=>v?doSearch(v):route(),300)});
 async function doSearch(q){
+  setColor(null);
   $app.innerHTML='<div class="empty">جاري البحث…</div>';
   const all=[];SUBJECTS.forEach(s=>s.lessons.forEach(l=>all.push({s,l})));
   await Promise.all(all.map(x=>loadMd(x.s,x.l)));
@@ -262,8 +284,8 @@ async function doSearch(q){
   }
   const re=new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'gi');
   $app.innerHTML=`<h2>نتائج البحث عن «${esc(q)}» (${hits.length})</h2><div class="list hits">${hits.map(h=>`
-   <div class="row" onclick="document.getElementById('q').value='';go('#/l/${h.s.id}/${h.l.n}')"><div class="num">${h.s.icon}</div>
-   <div class="t"><b dir="auto">${esc(h.l.title)}</b><span class="snip" dir="auto">…${esc(h.snip).replace(re,m=>'<mark>'+m+'</mark>')}…</span></div></div>`).join('')||'<div class="empty">لا نتائج</div>'}</div>`;
+   <div class="row" style="--c:${h.s.color}" onclick="document.getElementById('q').value='';go('#/l/${h.s.id}/${h.l.n}')"><div class="num">${h.s.icon}</div>
+   <div class="t"><b dir="auto"><span class="tag">${esc(h.s.title)}</span>${esc(h.l.title)}</b><span class="snip" dir="auto">…${esc(h.snip).replace(re,m=>'<mark>'+m+'</mark>')}…</span></div></div>`).join('')||'<div class="empty">لا نتائج</div>'}</div>`;
 }
 
 /* ---------- discuss ---------- */

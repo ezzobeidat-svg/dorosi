@@ -59,7 +59,7 @@ function syncLessons() {
   let pending = 0;
   Object.keys(groups).forEach(key => {
     const g = groups[key], chosen = choose_(g.items);
-    const sig = chosen.map(i => i.id).join(',');
+    const sig = chosen.map(i => i.date.getTime()).join(','); // نفس القيمة في حساب المرسِل والمستقبِل
     const file = pad_(g.n, g.subj.id === 'canada' ? 3 : 2) + '.html';
     const entry = { n: g.n, title: chosen[0].title, date: Utilities.formatDate(chosen[0].date, 'Asia/Jerusalem', 'yyyy-MM-dd'), file: file, sig: sig };
     if (old[key] && old[key].sig === sig) { done[key] = Object.assign({}, old[key], { title: entry.title }); return; }

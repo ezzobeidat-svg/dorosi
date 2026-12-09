@@ -12,7 +12,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="دروسي">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Noto+Sans+Hebrew:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM&#43;Plex&#43;Sans&#43;Arabic:wght@400;500;700&amp;family=Noto&#43;Sans&#43;Hebrew:wght@400;700&amp;display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
 <script>window.marked||document.write('<script src="vendor/marked.min.js"><\/script>')</script>
 <style>
@@ -95,7 +95,7 @@ mark{background:#fde68a;border-radius:3px}
 .menu button:hover{background:var(--bg)}
 #printArea{display:none}
 
-/* subject colors */
+ 
 .topbar{border-bottom:3px solid var(--c,var(--line))}
 .row{border-inline-start:6px solid var(--c,var(--line))}
 .row .num{background:color-mix(in srgb,var(--c,#0f5f5a) 14%,#fff);color:var(--c,var(--accent))}
@@ -148,14 +148,14 @@ article.lesson.md blockquote{background:color-mix(in srgb,var(--c,#0f5f5a) 10%,#
 <div class="toast" id="toast"></div>
 
 <script>
-/* ---------- storage ---------- */
+ 
 const KEY='dorosi.v1';
 let state={done:{},notes:{},opened:{}};
 try{const s=JSON.parse(localStorage.getItem(KEY)||'null'); if(s) state=Object.assign(state,s);}catch(e){}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
 const lid=(s,n)=>s+'/'+n;
 
-/* ---------- data ---------- */
+ 
 let SUBJECTS=[]; const mdCache={};
 async function loadIndex(){
   const r=await fetch('data/subjects.json',{cache:'no-cache'}); SUBJECTS=(await r.json()).subjects;
@@ -169,7 +169,7 @@ const subjById=id=>SUBJECTS.find(s=>s.id===id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function stats(s){const d=s.lessons.filter(l=>state.done[lid(s.id,l.n)]).length;return{d,t:s.lessons.length,p:s.lessons.length?Math.round(d*100/s.lessons.length):0}}
 
-/* ---------- render helpers ---------- */
+ 
 const isHtml=md=>/^\s*<(div|section|article|table|style|p|h\d|!--)/i.test(md);
 function toText(md){if(!isHtml(md))return md;const d=document.createElement('div');d.innerHTML=md.replace(/<style[\s\S]*?<\/style>/gi,'');d.querySelectorAll('br,p,div,li,h1,h2,h3,tr').forEach(e=>e.append('\n'));return d.textContent.replace(/\n\s*\n+/g,'\n\n')}
 function renderMd(md){
@@ -183,7 +183,7 @@ function toast(m){const t=document.getElementById('toast');t.textContent=m;t.cla
 function go(h){location.hash=h}
 function setColor(c){if(c)document.body.style.setProperty('--c',c);else document.body.style.removeProperty('--c')}
 
-/* ---------- views ---------- */
+ 
 function viewHome(){
   setColor(null);
   let D=0,T=0; SUBJECTS.forEach(s=>{const x=stats(s);D+=x.d;T+=x.t});
@@ -304,13 +304,13 @@ function discuss(s,l,md,notes){
   let p=`أريد أن أناقش معك درسًا من «${s.title}»: الدرس ${l.n} – ${l.title}.\n\nملخّص الدرس:\n${summary.trim()}\n`;
   if(notes.trim()) p+=`\nملاحظاتي وأسئلتي:\n${notes.trim()}\n`;
   p+=`\nناقشني فيه: اسألني أسئلة لتتأكد أنني فهمت، صحّح أخطائي، وأجب عن أسئلتي.`;
-  const url='https://claude.ai/new?q='+encodeURIComponent(p);
+  const url='https:
   try{navigator.clipboard.writeText(p)}catch(e){}
   toast('نُسخ نص المناقشة – يفتح Claude الآن');
   window.open(url.length>7000?'https://claude.ai/new':url,'_blank');
 }
 
-/* ---------- print / PDF ---------- */
+ 
 function printLessons(arr){
   const pa=document.getElementById('printArea');
   pa.innerHTML=arr.map(({s,l,md})=>{const n=(state.notes[lid(s.id,l.n)]||'').trim();return`

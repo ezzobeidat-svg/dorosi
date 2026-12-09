@@ -4,7 +4,6 @@
  * 1) ضع في إعدادات المشروع (Project Settings ← Script properties):
  *      GITHUB_TOKEN = رمز GitHub (Fine-grained, Contents: Read and write)
  *      GITHUB_REPO  = اسم-المستخدم/dorosi
- * 2) شغّل installSite مرة واحدة (يرفع الموقع نفسه).
  * 3) شغّل syncLessons (يجمع كل الدروس). إذا كانت كثيرة شغّله مرة ثانية حتى يكتب "اكتمل".
  * 4) شغّل installTrigger مرة واحدة (مزامنة تلقائية كل ساعة للدروس الجديدة).
  */
@@ -95,14 +94,8 @@ function syncLessons() {
   return msg;
 }
 
-function installSite() {
-  const html = HtmlService.createHtmlOutputFromFile('site').getContent();
-  commit_([
-    { path: 'index.html', content: html },
-    { path: '.nojekyll', content: '' },
-  ], 'تثبيت موقع دروسي');
-  Logger.log('تم رفع الموقع ✅ – فعّل GitHub Pages من إعدادات المستودع.');
-}
+// ملاحظة: الموقع نفسه مرفوع مسبقًا في المستودع، فلا حاجة لرفعه من هنا.
+// (HtmlService يغيّر بعض الرموز في الملف، لذلك أُلغيت دالة installSite.)
 
 function installTrigger() {
   ScriptApp.getProjectTriggers().filter(t => t.getHandlerFunction() === 'syncLessons').forEach(t => ScriptApp.deleteTrigger(t));

@@ -138,6 +138,7 @@ article.lesson.md blockquote{background:color-mix(in srgb,var(--c,#0f5f5a) 10%,#
     <button onclick="exportBackup()">💾 حفظ نسخة احتياطية (التقدّم والملاحظات)</button>
     <button onclick="document.getElementById('importFile').click()">📥 استرجاع نسخة احتياطية</button>
     <button onclick="go('#/notes')">📝 كل ملاحظاتي</button>
+    <button onclick="cloudSetup()">☁️ الحفظ في GitHub <span id="cloudState"></span></button>
     <button id="installBtn" onclick="installApp()">📲 تثبيت التطبيق على الهاتف</button>
   </div>
   <input type="file" id="importFile" accept=".json" hidden>
@@ -150,9 +151,10 @@ article.lesson.md blockquote{background:color-mix(in srgb,var(--c,#0f5f5a) 10%,#
 <script>
 /* ---------- storage ---------- */
 const KEY='dorosi.v1';
-let state={done:{},notes:{},opened:{}};
+let state={done:{},notes:{},opened:{},meta:{}};
 try{const s=JSON.parse(localStorage.getItem(KEY)||'null'); if(s) state=Object.assign(state,s);}catch(e){}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function save(){state.meta=state.meta||{};try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}if(window.cloudSchedule)cloudSchedule();}
+function touch(k,f){state.meta=state.meta||{};(state.meta[k]=state.meta[k]||{})[f]=Date.now();}
 const lid=(s,n)=>s+'/'+n;
 
 /* ---------- data ---------- */
@@ -227,7 +229,7 @@ function viewSubject(id){
     </div>`}).join(''):'<div class="empty">لا توجد دروس هنا</div>'}</div>`;
 }
 function setFilter(f,id){filter=f;viewSubject(id)}
-function toggleDone(sid,n){const k=lid(sid,n); if(state.done[k]) delete state.done[k]; else state.done[k]=new Date().toISOString(); save();}
+function toggleDone(sid,n){const k=lid(sid,n); if(state.done[k]) delete state.done[k]; else state.done[k]=new Date().toISOString(); touch(k,'d'); save();}
 
 async function viewLesson(sid,n){
   const s=subjById(sid); if(!s) return go('#/');
@@ -260,7 +262,7 @@ async function viewLesson(sid,n){
   </div>`;
   window.scrollTo(0,0);
   const ta=document.getElementById('notes'); let h;
-  ta.addEventListener('input',()=>{clearTimeout(h);h=setTimeout(()=>{state.notes[k]=ta.value;save();document.getElementById('savedLbl').textContent='✓ حُفظت '+new Date().toLocaleTimeString('ar',{hour:'2-digit',minute:'2-digit'})},400)});
+  ta.addEventListener('input',()=>{clearTimeout(h);h=setTimeout(()=>{state.notes[k]=ta.value;touch(k,'n');save();document.getElementById('savedLbl').textContent='✓ حُفظت '+new Date().toLocaleTimeString('ar',{hour:'2-digit',minute:'2-digit'})},400)});
   document.getElementById('doneBtn').onclick=()=>{toggleDone(sid,l.n);const b=document.getElementById('doneBtn'),on=!!state.done[k];b.className='btn '+(on?'done':'');b.textContent=on?'✓ تمت دراسته':'☐ علّم كمدروس';toast(on?'رائع! تم التعليم كمدروس':'أُلغي التعليم')};
   document.getElementById('pdfBtn').onclick=()=>printLessons([{s,l,md}]);
   document.getElementById('discussBtn').onclick=()=>discuss(s,l,md,ta.value);
@@ -333,6 +335,66 @@ document.getElementById('importFile').addEventListener('change',async e=>{
 });
 
 
+
+/* ---------- cloud sync (private GitHub repo) ---------- */
+const CKEY='dorosi.cloud';
+let cloud={};try{cloud=JSON.parse(localStorage.getItem(CKEY)||'{}')}catch(e){}
+let cloudTimer=null, cloudSha=null, cloudBusy=false;
+const cloudFile='progress.json';
+function setCloudState(t){const e=document.getElementById('cloudState');if(e)e.textContent=t;}
+function b64e(str){return btoa(unescape(encodeURIComponent(str)))}
+function b64d(b){return decodeURIComponent(escape(atob(b.replace(/\n/g,''))))}
+async function gh(method,body){
+  const r=await fetch('https://api.github.com/repos/'+cloud.repo+'/contents/'+cloudFile,{method,
+    headers:{Authorization:'Bearer '+cloud.token,Accept:'application/vnd.github+json'},body:body?JSON.stringify(body):undefined,cache:'no-store'});
+  if(method==='GET'&&r.status===404)return null;
+  if(!r.ok)throw new Error(r.status);
+  return r.json();
+}
+function mergeState(remote){
+  if(!remote)return false;let changed=false;
+  const keys=new Set([...Object.keys(remote.done||{}),...Object.keys(remote.notes||{}),...Object.keys(remote.meta||{}),...Object.keys(state.done),...Object.keys(state.notes)]);
+  state.meta=state.meta||{};
+  keys.forEach(k=>{
+    const rm=(remote.meta||{})[k]||{}, lm=state.meta[k]||{};
+    if((rm.d||0)>(lm.d||0)||(!lm.d&&!(k in state.done)&&remote.done&&k in remote.done)){
+      if(remote.done&&remote.done[k])state.done[k]=remote.done[k];else delete state.done[k];
+      (state.meta[k]=state.meta[k]||{}).d=rm.d||0;changed=true;}
+    if((rm.n||0)>(lm.n||0)||(!lm.n&&!state.notes[k]&&remote.notes&&remote.notes[k])){
+      if(remote.notes&&remote.notes[k]!=null)state.notes[k]=remote.notes[k];
+      (state.meta[k]=state.meta[k]||{}).n=rm.n||0;changed=true;}
+  });
+  return changed;
+}
+async function cloudSync(){
+  if(!cloud.token||!cloud.repo||cloudBusy)return;
+  cloudBusy=true;setCloudState('⏳');
+  try{
+    const f=await gh('GET');
+    if(f){cloudSha=f.sha;const changed=mergeState(JSON.parse(b64d(f.content)));
+      if(changed){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){};if(!document.querySelector('textarea:focus'))route();}}
+    const body={message:'تحديث التقدّم والملاحظات',content:b64e(JSON.stringify({done:state.done,notes:state.notes,meta:state.meta,saved:new Date().toISOString()},null,1))};
+    if(cloudSha)body.sha=cloudSha;
+    const res=await gh('PUT',body);cloudSha=res.content.sha;
+    setCloudState('✅');cloud.last=Date.now();try{localStorage.setItem(CKEY,JSON.stringify(cloud))}catch(e){}
+  }catch(e){setCloudState('⚠️');console.log('cloud',e);if(String(e.message)==='409'){cloudSha=null;cloudBusy=false;return cloudSync();}}
+  cloudBusy=false;
+}
+window.cloudSchedule=function(){if(!cloud.token)return;clearTimeout(cloudTimer);setCloudState('…');cloudTimer=setTimeout(cloudSync,2500)};
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'&&cloudTimer){clearTimeout(cloudTimer);cloudSync()}else if(document.visibilityState==='visible')cloudSync()});
+function cloudSetup(){
+  closeMenu();
+  const repo=prompt('اسم المستودع الخاص (Private) لحفظ التقدّم والملاحظات:',cloud.repo||'ezzobeidat-svg/dorosi-notes');
+  if(repo===null)return;
+  const token=prompt('الصق رمز GitHub الخاص بهذا المستودع (github_pat_...).\nاتركه فارغًا لإيقاف الحفظ في GitHub.',cloud.token?'(محفوظ – اضغط OK للإبقاء)':'');
+  if(token===null)return;
+  if(token.trim()===''){cloud={};localStorage.removeItem(CKEY);setCloudState('');toast('أُوقف الحفظ في GitHub');return;}
+  cloud.repo=repo.trim();if(!token.startsWith('(محفوظ'))cloud.token=token.trim();
+  try{localStorage.setItem(CKEY,JSON.stringify(cloud))}catch(e){}
+  toast('جاري الاتصال بـ GitHub…');cloudSha=null;
+  cloudSync().then(()=>toast(document.getElementById('cloudState').textContent==='✅'?'تم ✅ التقدّم والملاحظات محفوظة في GitHub':'تعذّر الاتصال – تأكد من اسم المستودع والرمز'));
+}
+
 /* ---------- PWA ---------- */
 let deferredPrompt=null;
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e;});
@@ -358,7 +420,7 @@ function route(){
   else viewHome();
 }
 window.addEventListener('hashchange',()=>{document.getElementById('q').value='';route()});
-loadIndex().then(route).catch(()=>{$app.innerHTML='<div class="empty">تعذّر تحميل قائمة الدروس</div>'});
+loadIndex().then(()=>{route();if(cloud.token){setCloudState('✅');cloudSync();}}).catch(()=>{$app.innerHTML='<div class="empty">تعذّر تحميل قائمة الدروس</div>'});
 </script>
 </body>
 </html>

@@ -10,7 +10,7 @@
  */
 
 const CFG = {
-  QUERY: 'in:sent to:ezzob1995@gmail.com',
+  QUERY: 'from:ezzobeidat@gmail.com to:ezzob1995@gmail.com',  // يعمل من الحسابين: المرسِل والمستقبِل
   BRANCH: 'main',
   MAX_SECONDS: 240,          // يتوقف قبل حد الـ 6 دقائق في Apps Script ويكمل في التشغيل التالي
 };

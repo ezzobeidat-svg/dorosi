@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:25:25.786Z",
+ "updated": "2026-12-10T23:22:13.139Z",
  "subjects": [
   {
    "id": "philosophy",
@@ -13,14 +13,14 @@
      "title": "ما هي الفلسفة؟ ولماذا نتفلسف؟",
      "date": "2026-10-27",
      "file": "01.html",
-     "sig": "1a17e9f4cc275bd2"
+     "sig": "1793125731000"
     },
     {
      "n": 2,
      "title": "الحجّة، والمقدّمات والنتيجة، والمغالطات المنطقية",
      "date": "2026-10-28",
      "file": "02.html",
-     "sig": "1a1810e7b8ad35fc"
+     "sig": "1793166572000"
     },
     {
      "n": 3,
@@ -78,14 +78,14 @@
      "title": "أصل الإنسان",
      "date": "2026-10-28",
      "file": "01.html",
-     "sig": "1a183c163d375d0b"
+     "sig": "1793211851000"
     },
     {
      "n": 2,
      "title": "العصر الحجري: النار والصيد وأوّل فنّ",
      "date": "2026-10-31",
      "file": "02.html",
-     "sig": "1a190405f41be426"
+     "sig": "1793421498000"
     },
     {
      "n": 3,
@@ -136,21 +136,21 @@
      "title": "מהו משא ומתן (النسخة الكاملة والمفصّلة)",
      "date": "2026-10-20",
      "file": "01.html",
-     "sig": "1a15b12003b04b18"
+     "sig": "1792529269000"
     },
     {
      "n": 2,
      "title": "הכנה: מטרות, גבולות ו-BATNA (نسخة مصحّحة وواضحة)",
      "date": "2026-10-21",
      "file": "02.html",
-     "sig": "1a15b574f1688b31"
+     "sig": "1792533810000"
     },
     {
      "n": 3,
      "title": "הקשבה פעילה ושאלות פתוחות",
      "date": "2026-10-26",
      "file": "03.html",
-     "sig": "1a177423bd7faf4e"
+     "sig": "1793002191000"
     },
     {
      "n": 4,
@@ -464,7 +464,7 @@
      "title": "סדר דין אזרחי ופלילי + דיני חוזים",
      "date": "2026-10-29",
      "file": "01.html",
-     "sig": "1a18868be3e6a0e7"
+     "sig": "1793289928000"
     },
     {
      "n": 2,
@@ -515,28 +515,28 @@
      "title": "NCLEX: Management of Care – Sepsis Prioritization · CSMLS: QC – Westgard 4-1s",
      "date": "2026-10-27",
      "file": "001.html",
-     "sig": "1a17e9d0225b1244"
+     "sig": "1793125581000"
     },
     {
      "n": 2,
      "title": "NCLEX: IV Potassium Safety · CSMLS: Microcytic Anemia (Hematology)",
      "date": "2026-10-28",
      "file": "002.html",
-     "sig": "1a180d0ac8d75607"
+     "sig": "1793162521000"
     },
     {
      "n": 3,
      "title": "NCLEX: DKA Bow-Tie (Physiological Adaptation) · CSMLS: Proteus ID (Microbiology)",
      "date": "2026-10-29",
      "file": "003.html",
-     "sig": "1a185f6c470736d7"
+     "sig": "1793248904000"
     },
     {
      "n": 4,
      "title": "NCLEX: C. difficile Precautions SATA (Safety & Infection Control) · CSMLS: Antibody ID – Anti-Fyᵃ (Transfusion)",
      "date": "2026-10-30",
      "file": "004.html",
-     "sig": "1a18b1d62ee18cb9"
+     "sig": "1793335319000"
     },
     {
      "n": 5,
@@ -892,14 +892,14 @@
      "title": "الأدوات، مسك القلم، والتحكم بالخط",
      "date": "2026-10-23",
      "file": "01.html",
-     "sig": "1a16749120955db8"
+     "sig": "1792734204000"
     },
     {
      "n": 2,
      "title": "الأشكال الأساسية والمجسّمات وجودة الخط",
      "date": "2026-10-30",
      "file": "02.html",
-     "sig": "1a18b8c3d9b7c62a"
+     "sig": "1793342585000"
     },
     {
      "n": 3,

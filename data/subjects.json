@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T11:25:24.664Z",
+ "updated": "2026-12-10T12:22:17.918Z",
  "subjects": [
   {
    "id": "philosophy",
@@ -27,7 +27,7 @@
      "title": "من الأسطورة إلى العقل: طاليس وأنكسيمندريس",
      "date": "2026-11-04",
      "file": "03.html",
-     "sig": "1a1a51bd98c16f66"
+     "sig": "1a1a51bd0e02640b"
     },
     {
      "n": 4,
@@ -85,7 +85,7 @@
      "title": "العصر الحجري: النار والصيد وأوّل فنّ",
      "date": "2026-10-31",
      "file": "02.html",
-     "sig": "1a190405f41be426"
+     "sig": "1a190405af7d44d2"
     },
     {
      "n": 3,
@@ -133,10 +133,10 @@
    "lessons": [
     {
      "n": 1,
-     "title": "מהו משא ומתן",
-     "date": "2026-10-12",
+     "title": "מהו משא ומתן (النسخة الكاملة والمفصّلة)",
+     "date": "2026-10-20",
      "file": "01.html",
-     "sig": "1a12ee4715218434"
+     "sig": "1a15b12003b04b18"
     },
     {
      "n": 2,
@@ -248,7 +248,7 @@
      "title": "משא ומתן בין תרבויות: ישיר ועקיף, היררכיה וכבוד",
      "date": "2026-11-02",
      "file": "17.html",
-     "sig": "1a19b5442d977035"
+     "sig": "1a19b5439a714b12"
     },
     {
      "n": 18,
@@ -464,14 +464,14 @@
      "title": "סדר דין אזרחי ופלילי + דיני חוזים",
      "date": "2026-10-29",
      "file": "01.html",
-     "sig": "1a18868c61328d39"
+     "sig": "1a18868be3e6a0e7"
     },
     {
      "n": 2,
      "title": "דיני ראיות ודיני נזיקין",
      "date": "2026-11-05",
      "file": "02.html",
-     "sig": "1a1ac684680619ad"
+     "sig": "1a1ac683befeebd5"
     },
     {
      "n": 3,
@@ -515,63 +515,63 @@
      "title": "NCLEX: IV Potassium Safety · CSMLS: Microcytic Anemia (Hematology)",
      "date": "2026-10-28",
      "file": "002.html",
-     "sig": "1a180d0b6c98605a"
+     "sig": "1a180d0ac8d75607"
     },
     {
      "n": 3,
      "title": "NCLEX: DKA Bow-Tie (Physiological Adaptation) · CSMLS: Proteus ID (Microbiology)",
      "date": "2026-10-29",
      "file": "003.html",
-     "sig": "1a185f6c97f18aad"
+     "sig": "1a185f6c470736d7"
     },
     {
      "n": 4,
      "title": "NCLEX: C. difficile Precautions SATA (Safety & Infection Control) · CSMLS: Antibody ID – Anti-Fyᵃ (Transfusion)",
      "date": "2026-10-30",
      "file": "004.html",
-     "sig": "1a18b1d62ee18cb9"
+     "sig": "1a18b1d5a7a2ed2c"
     },
     {
      "n": 5,
      "title": "NCLEX: Hallucinations – Therapeutic Communication (Psychosocial) · CSMLS: Breast Biopsy Fixation ER/PR/HER2 (Histotechnology)",
      "date": "2026-10-31",
      "file": "005.html",
-     "sig": "1a19042c7060906e"
+     "sig": "1a19042c25537ea2"
     },
     {
      "n": 6,
      "title": "NCLEX: Heparin-Induced Thrombocytopenia (Reduction of Risk) · CSMLS: Osmolal Gap – Toxic Alcohol (Clinical Chemistry)",
      "date": "2026-11-01",
      "file": "006.html",
-     "sig": "1a195694e74f04af"
+     "sig": "1a19569497fa5373"
     },
     {
      "n": 7,
      "title": "NCLEX: Health Promotion (breastfeeding matrix) · CSMLS: Pre-analytical coag (citrate/high Hct)",
      "date": "2026-11-02",
      "file": "007.html",
-     "sig": "1a19a8fa370da87f"
+     "sig": "1a19a8f9a3cdd8fa"
     },
     {
      "n": 8,
      "title": "NCLEX: Basic Care & Comfort (feeding tube placement) · CSMLS: Microbiology (D-test)",
      "date": "2026-11-03",
      "file": "008.html",
-     "sig": "1a19fb56ef774bc5"
+     "sig": "1a19fb569ce6eea1"
     },
     {
      "n": 9,
      "title": "NCLEX: Management of Care (Delegation) · CSMLS: Clinical Chemistry (Biotin Interference)",
      "date": "2026-11-04",
      "file": "009.html",
-     "sig": "1a1a4dc12567b749"
+     "sig": "1a1a4dc0c18c070f"
     },
     {
      "n": 10,
      "title": "NCLEX: Lithium toxicity (NGN cloze) · CSMLS: Schistocytes & TTP",
      "date": "2026-11-05",
      "file": "010.html",
-     "sig": "1a1aa02ac2b5c5d4"
+     "sig": "1a1aa02a5801eed9"
     },
     {
      "n": 11,
@@ -832,7 +832,7 @@
      "title": "علم القصة: لماذا تعمل القصص على الدماغ",
      "date": "2026-11-01",
      "file": "01.html",
-     "sig": "1a197fd8eaa31c18"
+     "sig": "1a197fd88652160a"
     },
     {
      "n": 2,
@@ -892,7 +892,7 @@
      "title": "الأشكال الأساسية والمجسّمات وجودة الخط",
      "date": "2026-10-30",
      "file": "02.html",
-     "sig": "1a18b8c3d9b7c62a"
+     "sig": "1a18b8c3806b770f"
     },
     {
      "n": 3,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:25:28.245Z",
+ "updated": "2026-12-10T03:04:51.102Z",
  "subjects": [
   {
    "id": "philosophy",
@@ -27,14 +27,14 @@
      "title": "من الأسطورة إلى العقل: طاليس وأنكسيمندريس",
      "date": "2026-11-04",
      "file": "03.html",
-     "sig": "1a1a51bd0e02640b"
+     "sig": "1a1a51bd98c16f66"
     },
     {
      "n": 4,
      "title": "أنكسيمانس وفيثاغورس: من «الهواء» إلى «العدد»",
      "date": "2026-11-11",
      "file": "04.html",
-     "sig": "1a1c925918485fca"
+     "sig": "1a1c9259f5ee1fe0"
     },
     {
      "n": 5,
@@ -55,14 +55,14 @@
      "title": "إمبيدوكليس وأنكساغوراس: العناصر الأربعة، الحبّ والكراهية، والعقل",
      "date": "2026-12-02",
      "file": "07.html",
-     "sig": "1a2354e46abae8c9"
+     "sig": "1a2354e4bbcd3fb0"
     },
     {
      "n": 8,
      "title": "الذرّيون: لوقيبوس وديموقريطس",
      "date": "2026-12-09",
      "file": "08.html",
-     "sig": "1a2595729c5983bb"
+     "sig": "1a259572cfa88a8c"
     }
    ]
   },
@@ -92,14 +92,14 @@
      "title": "الثورة الزراعية",
      "date": "2026-11-07",
      "file": "03.html",
-     "sig": "1a1b44c883b323ed"
+     "sig": "1a1b44c8cef52b69"
     },
     {
      "n": 4,
      "title": "سومر: المدن الأولى والكتابة",
      "date": "2026-11-14",
      "file": "04.html",
-     "sig": "1a1d859612782171"
+     "sig": "1a1d8596685ec6b4"
     },
     {
      "n": 5,
@@ -113,14 +113,14 @@
      "title": "بابل وشريعة حمورابي",
      "date": "2026-11-28",
      "file": "06.html",
-     "sig": "1a220721f1e94dab"
+     "sig": "1a220722529a3d76"
     },
     {
      "n": 7,
      "title": "آشور، الإمبراطورية الحديدية",
      "date": "2026-12-05",
      "file": "07.html",
-     "sig": "1a2447e72fea1dbe"
+     "sig": "1a2447e7b7b01cd4"
     }
    ]
   },
@@ -248,14 +248,14 @@
      "title": "משא ומתן בין תרבויות: ישיר ועקיף, היררכיה וכבוד",
      "date": "2026-11-02",
      "file": "17.html",
-     "sig": "1a19b5439a714b12"
+     "sig": "1a19b5442d977035"
     },
     {
      "n": 18,
      "title": "משא ומתן רב-צדדי: קואליציות, סדר שיחות וכללי החלטה",
      "date": "2026-11-09",
      "file": "18.html",
-     "sig": "1a1bf5c44359ecac"
+     "sig": "1a1bf5c52fc7686d"
     },
     {
      "n": 19,
@@ -276,14 +276,14 @@
      "title": "אתיקה במשא ומתן: בלוף, הסתרת מידע ושקר (חלק 2/2)",
      "date": "2026-11-30",
      "file": "21.html",
-     "sig": "1a22b82ff54c9f60"
+     "sig": "1a22b83049277e8e"
     },
     {
      "n": 22,
      "title": "כוח במשא ומתן: כשאתה הצד \"החלש\"",
      "date": "2026-12-07",
      "file": "22.html",
-     "sig": "1a24f8a8227eb4e2"
+     "sig": "1a24f8a878faea23"
     }
    ]
   },
@@ -471,14 +471,14 @@
      "title": "דיני ראיות ודיני נזיקין",
      "date": "2026-11-05",
      "file": "02.html",
-     "sig": "1a1ac683befeebd5"
+     "sig": "1a1ac684680619ad"
     },
     {
      "n": 3,
      "title": "אתיקה מקצועית ודיני מקרקעין",
      "date": "2026-11-12",
      "file": "03.html",
-     "sig": "1a1d074360e6d4da"
+     "sig": "1a1d0743f21a54be"
     },
     {
      "n": 4,
@@ -492,7 +492,7 @@
      "title": "סדר דין פלילי + יחסי ממון בין בני זוג",
      "date": "2026-12-03",
      "file": "05.html",
-     "sig": "1a23c9aaa88625f4"
+     "sig": "1a23c9ab4135bc5d"
     }
    ]
   },
@@ -550,84 +550,84 @@
      "title": "NCLEX: Health Promotion (breastfeeding matrix) · CSMLS: Pre-analytical coag (citrate/high Hct)",
      "date": "2026-11-02",
      "file": "007.html",
-     "sig": "1a19a8f9a3cdd8fa"
+     "sig": "1a19a8fa370da87f"
     },
     {
      "n": 8,
      "title": "NCLEX: Basic Care & Comfort (feeding tube placement) · CSMLS: Microbiology (D-test)",
      "date": "2026-11-03",
      "file": "008.html",
-     "sig": "1a19fb569ce6eea1"
+     "sig": "1a19fb56ef774bc5"
     },
     {
      "n": 9,
      "title": "NCLEX: Management of Care (Delegation) · CSMLS: Clinical Chemistry (Biotin Interference)",
      "date": "2026-11-04",
      "file": "009.html",
-     "sig": "1a1a4dc0c18c070f"
+     "sig": "1a1a4dc12567b749"
     },
     {
      "n": 10,
      "title": "NCLEX: Lithium toxicity (NGN cloze) · CSMLS: Schistocytes & TTP",
      "date": "2026-11-05",
      "file": "010.html",
-     "sig": "1a1aa02a5801eed9"
+     "sig": "1a1aa02ac2b5c5d4"
     },
     {
      "n": 11,
      "title": "NCLEX: Cushing's triad & herniation · CSMLS: Brucella lab exposure",
      "date": "2026-11-06",
      "file": "011.html",
-     "sig": "1a1af2aa7f990120"
+     "sig": "1a1af2aadd455b90"
     },
     {
      "n": 12,
      "title": "NCLEX: Post-thyroidectomy hypocalcemia (NGN highlight) · CSMLS: FMH & RhIG dose",
      "date": "2026-11-07",
      "file": "012.html",
-     "sig": "1a1b44f9406c7d93"
+     "sig": "1a1b44f9d8a5677d"
     },
     {
      "n": 13,
      "title": "NCLEX: Safe restraint application · CSMLS: PAS-diastase QC failure",
      "date": "2026-11-08",
      "file": "013.html",
-     "sig": "1a1b975302fd002a"
+     "sig": "1a1b975344ff7672"
     },
     {
      "n": 14,
      "title": "NCLEX: Psychosocial – Alcohol Withdrawal · CSMLS: QC – Westgard R-4s",
      "date": "2026-11-09",
      "file": "014.html",
-     "sig": "1a1be9c9e425ecdf"
+     "sig": "1a1be9ca5f39c751"
     },
     {
      "n": 15,
      "title": "NCLEX: Basic Care & Comfort (Bow-Tie – Urinary Retention) · CSMLS: Hematology (EDTA Platelet Clumping)",
      "date": "2026-11-10",
      "file": "015.html",
-     "sig": "1a1c3c3614a6011c"
+     "sig": "1a1c3c36b3dc2b2c"
     },
     {
      "n": 16,
      "title": "NCLEX: Digoxin toxicity · CSMLS: Acute hemolytic transfusion reaction",
      "date": "2026-11-11",
      "file": "016.html",
-     "sig": "1a1c8ea1300fa668"
+     "sig": "1a1c8ea18657b907"
     },
     {
      "n": 17,
      "title": "NCLEX: Health Promotion (infant development) · CSMLS: Pre-analytical (EDTA contamination)",
      "date": "2026-11-12",
      "file": "017.html",
-     "sig": "1a1ce104868c8786"
+     "sig": "1a1ce104d68470e0"
     },
     {
      "n": 18,
      "title": "NCLEX: CTAS Triage (Mgmt of Care, NGN Matrix) · CSMLS: Irradiated Component Selection",
      "date": "2026-11-13",
      "file": "018.html",
-     "sig": "1a1d33755aa9942c"
+     "sig": "1a1d3375b01d84f3"
     },
     {
      "n": 19,
@@ -725,91 +725,91 @@
      "title": "NCLEX: Management of Care (Informed refusal – SATA) · CSMLS: Microbiology (mCIM/eCIM carbapenemase)",
      "date": "2026-11-27",
      "file": "032.html",
-     "sig": "1a21b4ef6f7081b2"
+     "sig": "1a21b4efd7dc0ae6"
     },
     {
      "n": 33,
      "title": "NCLEX: End-of-Life Comfort Care (NGN Matrix) · CSMLS: Acid–Base Interpretation",
      "date": "2026-11-28",
      "file": "033.html",
-     "sig": "1a2207554200ad7e"
+     "sig": "1a220755830a4ee4"
     },
     {
      "n": 34,
      "title": "NCLEX: Physiological Adaptation (adrenal crisis) · CSMLS: Hematology (APL/DIC)",
      "date": "2026-11-29",
      "file": "034.html",
-     "sig": "1a2259ba3cd30b1d"
+     "sig": "1a2259ba67ff2594"
     },
     {
      "n": 35,
      "title": "NCLEX: Bloodborne Exposure (Safety & IPC) · CSMLS: Sigma Metrics & QC Rules",
      "date": "2026-11-30",
      "file": "035.html",
-     "sig": "1a22ac304a6f080c"
+     "sig": "1a22ac30a091af73"
     },
     {
      "n": 36,
      "title": "NCLEX: Health Promotion (osteoporosis) · CSMLS: Transfusion (platelet refractoriness/CCI)",
      "date": "2026-12-01",
      "file": "036.html",
-     "sig": "1a22fe85aa0a2b21"
+     "sig": "1a22fe85e339b07a"
     },
     {
      "n": 37,
      "title": "NCLEX: Reduction of Risk – Compartment Syndrome (Bow-Tie) · CSMLS: Parasitology – Malaria Smear",
      "date": "2026-12-02",
      "file": "037.html",
-     "sig": "1a2350fed1804e09"
+     "sig": "1a2350ff3a6f6f54"
     },
     {
      "n": 38,
      "title": "NCLEX: Vancomycin Infusion Reaction · CSMLS: Pseudohyponatremia (Indirect vs Direct ISE)",
      "date": "2026-12-03",
      "file": "038.html",
-     "sig": "1a23a35ef2674866"
+     "sig": "1a23a35f243053b6"
     },
     {
      "n": 39,
      "title": "NCLEX: Psychosocial – Intimate Partner Violence (SATA) · CSMLS: Coagulation – von Willebrand Disease Typing",
      "date": "2026-12-04",
      "file": "039.html",
-     "sig": "1a23f5bc817d363a"
+     "sig": "1a23f5bcc6f9233c"
     },
     {
      "n": 40,
      "title": "NCLEX: Management of Care (NGN Matrix) · CSMLS: Histotechnology (Decalcification)",
      "date": "2026-12-05",
      "file": "040.html",
-     "sig": "1a244826b74e935d"
+     "sig": "1a244826e5071b18"
     },
     {
      "n": 41,
      "title": "NCLEX: Autonomic dysreflexia · CSMLS: Ammonia specimen handling",
      "date": "2026-12-06",
      "file": "041.html",
-     "sig": "1a249a91ce32969a"
+     "sig": "1a249a928dab1085"
     },
     {
      "n": 42,
      "title": "NCLEX: Measles precautions · CSMLS: Antigen-negative units",
      "date": "2026-12-07",
      "file": "042.html",
-     "sig": "1a24ecd4d9c1c7b7"
+     "sig": "1a24ecd52aceb22c"
     },
     {
      "n": 43,
      "title": "NCLEX: Enteral nutrition · CSMLS: Susceptibility-testing QC",
      "date": "2026-12-08",
      "file": "043.html",
-     "sig": "1a253f43fad35025"
+     "sig": "1a253f443210d311"
     },
     {
      "n": 44,
      "title": "NCLEX: Health Promotion (safe infant sleep, SATA) · CSMLS: Chemistry (prolactin hook effect)",
      "date": "2026-12-09",
      "file": "044.html",
-     "sig": "1a2591b1b06f4218"
+     "sig": "1a2591b2bfd76fc3"
     }
    ]
   },
@@ -825,14 +825,14 @@
      "title": "علم القصة: لماذا تعمل القصص على الدماغ",
      "date": "2026-11-01",
      "file": "01.html",
-     "sig": "1a197fd88652160a"
+     "sig": "1a197fd8eaa31c18"
     },
     {
      "n": 2,
      "title": "البنى المتقدمة: خمسة هياكل ومتى تختار كلًّا منها",
      "date": "2026-12-01",
      "file": "02.html",
-     "sig": "1a2327ec77e2a06c"
+     "sig": "1a2327ece939b597"
     }
    ]
   },
@@ -855,14 +855,14 @@
      "title": "اعرف نفسك قبل أن تختار",
      "date": "2026-12-01",
      "file": "02.html",
-     "sig": "1a232b8ba0738de3"
+     "sig": "1a232b8c1340d5aa"
     },
     {
      "n": 3,
      "title": "معايير اختيار الشريك والتوافق",
      "date": "2026-12-08",
      "file": "03.html",
-     "sig": "1a256c54912b5bdb"
+     "sig": "1a256c553b05f3e0"
     }
    ]
   },
@@ -892,14 +892,14 @@
      "title": "أساسيات المنظور: نقطة تلاشٍ واحدة ونقطتان",
      "date": "2026-11-06",
      "file": "03.html",
-     "sig": "1a1af9829c1d351f"
+     "sig": "1a1af9831db3b980"
     },
     {
      "n": 4,
      "title": "القيم: سلّم الدرجات والتهشير",
      "date": "2026-11-13",
      "file": "04.html",
-     "sig": "1a1d3a58b68d8287"
+     "sig": "1a1d3a5918575f79"
     },
     {
      "n": 5,
@@ -913,14 +913,14 @@
      "title": "القياس والنِّسب بالعين وبالقلم (Sight-Size)",
      "date": "2026-11-27",
      "file": "06.html",
-     "sig": "1a21bbe2ae1e7285"
+     "sig": "1a21bbe34cf9f00e"
     },
     {
      "n": 7,
      "title": "نسب جسم الإنسان بعدد الرؤوس والهيكل العصوي",
      "date": "2026-12-04",
      "file": "07.html",
-     "sig": "1a23fca7981dc5b2"
+     "sig": "1a23fca7f7a66a58"
     }
    ]
   },

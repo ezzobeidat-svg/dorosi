@@ -138,7 +138,10 @@ function buildHtml_(chosen) {
     const m = i.m;
     let out = cleanHtml_(m.getBody());
     m.getAttachments({ includeInlineImages: false }).forEach(a => {
-      if (/\.html?$/i.test(a.getName())) out += '\n<hr class="part">\n' + cleanHtml_(a.getDataAsString('UTF-8'));
+      if (/\.html?$/i.test(a.getName())) {
+        const txt = a.getDataAsString('UTF-8');
+        if ((txt.match(/\?{4,}/g) || []).length < 20) out += '\n<hr class="part">\n' + cleanHtml_(txt); // تجاهل الملفات التالفة
+      }
     });
     return out;
   }).join('\n<hr class="part">\n');

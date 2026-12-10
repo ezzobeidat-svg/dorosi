@@ -194,13 +194,14 @@ function touch(k,f){state.meta=state.meta||{};(state.meta[k]=state.meta[k]||{})[
 const lid=(s,n)=>s+'/'+n;
 
 /* ---------- data ---------- */
-let SUBJECTS=[]; const mdCache={};
+let SUBJECTS=[], OVERRIDES={}; const mdCache={};
 async function loadIndex(){
   const r=await fetch('data/subjects.json',{cache:'no-cache'}); SUBJECTS=(await r.json()).subjects;
+  try{const o=await fetch('data/overrides.json',{cache:'no-cache'});if(o.ok)OVERRIDES=await o.json();}catch(e){}
 }
 async function loadMd(subj,lesson){
   const k=lid(subj.id,lesson.n); if(mdCache[k]) return mdCache[k];
-  const r=await fetch('lessons/'+subj.id+'/'+lesson.file,{cache:'no-cache'});
+  const r=await fetch('lessons/'+subj.id+'/'+(OVERRIDES[k]||lesson.file),{cache:'no-cache'});
   const t=r.ok?await r.text():'# لم يتم العثور على الدرس'; mdCache[k]=t; return t;
 }
 const subjById=id=>SUBJECTS.find(s=>s.id===id);

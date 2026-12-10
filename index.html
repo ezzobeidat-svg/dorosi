@@ -110,6 +110,37 @@ article.lesson.md blockquote{background:color-mix(in srgb,var(--c,#0f5f5a) 10%,#
 .chip.on{background:var(--c,var(--accent));border-color:var(--c,var(--accent))}
 .btn.primary{background:var(--c,var(--accent));border-color:var(--c,var(--accent))}
 .tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:99px;background:var(--c);color:#fff;margin-inline-end:6px}
+
+/* dark mode */
+body.dark{--bg:#111417;--card:#1b2024;--ink:#e6e8ea;--muted:#9aa3ab;--line:#2c343a;--accent-soft:#1f3532}
+body.dark .search input,body.dark .panel textarea{background:#14181b;color:var(--ink)}
+body.dark article.lesson.raw{background:#fbfaf7;color:#1f2328}
+body.dark article.lesson.md blockquote{background:#1f2a2a}
+body.dark .menu{background:#1b2024}
+body.dark .bar{background:#2c343a}
+body.dark .btn,body.dark .chip,body.dark .iconbtn{color:var(--ink)}
+/* today / stats */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;margin:0 0 14px}
+.tcell{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center;cursor:pointer;font-size:14px;color:var(--muted)}
+.tbig{font-size:22px;font-weight:700;color:var(--ink)}
+.nextup{background:var(--card);border:1px solid var(--line);border-inline-start:6px solid var(--c);border-radius:12px;padding:12px 14px;margin-bottom:16px;cursor:pointer}
+.spark{display:flex;align-items:flex-end;gap:4px;height:110px}
+.sb{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;font-size:11px;color:var(--muted)}
+.sb i{display:block;width:100%;background:var(--accent);border-radius:4px 4px 0 0;min-height:2px}
+.srow{display:grid;grid-template-columns:150px 1fr 50px;gap:10px;align-items:center;padding:6px 0;cursor:pointer;font-size:15px}
+/* cards & quiz */
+.card3d{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:16px;padding:20px;max-width:640px;margin:0 auto}
+.cmeta{font-size:13px;color:var(--muted);margin-bottom:10px}
+.cfront{font-size:19px;line-height:1.9;margin-bottom:16px}
+.cans{font-size:22px;font-weight:700;color:var(--c);margin:6px 0 14px}
+.cbtns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.clink{display:block;text-align:center;margin-top:12px;font-size:13px;cursor:pointer}
+.quiz .qtext{font-size:18px;line-height:1.9}
+.opts{display:grid;gap:8px}
+.opt{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:10px 12px;text-align:start;font-size:16px}
+.opt.ok{background:#dcfce7;border-color:#16a34a;color:#14532d}
+.opt.bad{background:#fee2e2;border-color:#dc2626;color:#7f1d1d}
+.btn.star{background:#fef3c7;border-color:#d97706;color:#92400e}
 @media (max-width:600px){
   body{font-size:16px}
   .brand small{display:none}
@@ -137,7 +168,12 @@ article.lesson.md blockquote{background:color-mix(in srgb,var(--c,#0f5f5a) 10%,#
   <div class="menu" id="menu">
     <button onclick="exportBackup()">💾 حفظ نسخة احتياطية (التقدّم والملاحظات)</button>
     <button onclick="document.getElementById('importFile').click()">📥 استرجاع نسخة احتياطية</button>
+    <button onclick="go('#/today')">☀️ خطة اليوم</button>
+    <button onclick="go('#/cards')">🃏 بطاقات المراجعة</button>
+    <button onclick="go('#/fav')">⭐ المفضّلة</button>
+    <button onclick="go('#/stats')">📊 إحصائياتي</button>
     <button onclick="go('#/notes')">📝 كل ملاحظاتي</button>
+    <button onclick="toggleDark()">🌙 الوضع الليلي</button>
     <button onclick="cloudSetup()">☁️ الحفظ في GitHub <span id="cloudState"></span></button>
     <button id="installBtn" onclick="installApp()">📲 تثبيت التطبيق على الهاتف</button>
   </div>
@@ -195,6 +231,7 @@ function viewHome(){
     <div><h1>أهلًا عز 👋</h1><div class="stat">درستَ ${D} من ${T} درسًا (${p}%)</div></div>
     <div style="flex:1;min-width:180px;max-width:360px"><div class="bar"><i style="width:${p}%"></i></div></div>
   </section>
+  ${window.todayBlock?todayBlock():''}
   <div class="grid">${SUBJECTS.map(s=>{const x=stats(s);return`
     <div class="subj" style="--c:${s.color}" onclick="go('#/s/${s.id}')">
       <div class="ic">${s.icon}</div><h3>${esc(s.title)}</h3><p>${esc(s.desc||'')}</p>
@@ -248,9 +285,11 @@ async function viewLesson(sid,n){
       <button class="btn primary" id="discussBtn">💬 ناقش مع Claude</button>
       <button class="btn" id="pdfBtn">🖨️ PDF</button>
       <button class="btn" onclick="document.getElementById('notes').scrollIntoView({behavior:'smooth'})">📝 ملاحظات</button>
+      ${window.lessonExtras?lessonExtras(s,l,k):''}
     </div>
   </div>
   <article class="lesson ${isHtml(md)?'raw':'md'}" id="lessonBody">${renderMd(md)}</article>
+  <section id="quizBox"></section>
   <section class="panel" id="notesPanel">
     <h3>📝 ملاحظاتي على هذا الدرس</h3>
     <textarea id="notes" dir="auto" placeholder="اكتب هنا ملاحظاتك، إجاباتك على أسئلة الدرس، أو ما تريد مناقشته…">${esc(state.notes[k]||'')}</textarea>
@@ -353,6 +392,7 @@ async function gh(method,body){
 }
 function mergeState(remote){
   if(!remote)return false;let changed=false;
+  if((remote.xAt||0)>(state.xAt||0)){['fav','srs','quiz','log'].forEach(f=>{if(remote[f])state[f]=remote[f]});state.xAt=remote.xAt;changed=true;}
   const keys=new Set([...Object.keys(remote.done||{}),...Object.keys(remote.notes||{}),...Object.keys(remote.meta||{}),...Object.keys(state.done),...Object.keys(state.notes)]);
   state.meta=state.meta||{};
   keys.forEach(k=>{
@@ -373,7 +413,7 @@ async function cloudSync(){
     const f=await gh('GET');
     if(f){cloudSha=f.sha;const changed=mergeState(JSON.parse(b64d(f.content)));
       if(changed){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){};if(!document.querySelector('textarea:focus'))route();}}
-    const body={message:'تحديث التقدّم والملاحظات',content:b64e(JSON.stringify({done:state.done,notes:state.notes,meta:state.meta,saved:new Date().toISOString()},null,1))};
+    const body={message:'تحديث التقدّم والملاحظات',content:b64e(JSON.stringify({done:state.done,notes:state.notes,meta:state.meta,fav:state.fav,srs:state.srs,quiz:state.quiz,log:state.log,xAt:state.xAt,saved:new Date().toISOString()},null,1))};
     if(cloudSha)body.sha=cloudSha;
     const res=await gh('PUT',body);cloudSha=res.content.sha;
     setCloudState('✅');cloud.last=Date.now();try{localStorage.setItem(CKEY,JSON.stringify(cloud))}catch(e){}
@@ -414,6 +454,7 @@ document.addEventListener('click',e=>{if(!menu.contains(e.target))closeMenu()});
 function route(){
   closeMenu();
   const h=location.hash.replace(/^#\/?/,'').split('/');
+  if(window.extraRoute&&extraRoute(h))return;
   if(h[0]==='s') viewSubject(h[1]);
   else if(h[0]==='l') viewLesson(h[1],h[2]);
   else if(h[0]==='notes') viewNotes();
@@ -422,5 +463,6 @@ function route(){
 window.addEventListener('hashchange',()=>{document.getElementById('q').value='';route()});
 loadIndex().then(()=>{route();if(cloud.token){setCloudState('✅');cloudSync();}}).catch(()=>{$app.innerHTML='<div class="empty">تعذّر تحميل قائمة الدروس</div>'});
 </script>
+<script src="features.js"></script>
 </body>
 </html>

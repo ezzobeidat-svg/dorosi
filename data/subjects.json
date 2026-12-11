@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:06:45.056Z",
+ "updated": "2026-12-11T19:25:42.630Z",
  "subjects": [
   {
    "id": "philosophy",
@@ -55,14 +55,14 @@
      "title": "إمبيدوكليس وأنكساغوراس: العناصر الأربعة، الحبّ والكراهية، والعقل",
      "date": "2026-12-02",
      "file": "07.html",
-     "sig": "1a2354e4bbcd3fb0"
+     "sig": "1796190651000"
     },
     {
      "n": 8,
      "title": "الذرّيون: لوقيبوس وديموقريطس",
      "date": "2026-12-09",
      "file": "08.html",
-     "sig": "1a259572cfa88a8c"
+     "sig": "1796795213000"
     }
    ]
   },
@@ -120,7 +120,7 @@
      "title": "آشور، الإمبراطورية الحديدية",
      "date": "2026-12-05",
      "file": "07.html",
-     "sig": "1a2447e7b7b01cd4"
+     "sig": "1796445467000"
     }
    ]
   },
@@ -276,14 +276,14 @@
      "title": "אתיקה במשא ומתן: בלוף, הסתרת מידע ושקר (חלק 2/2)",
      "date": "2026-11-30",
      "file": "21.html",
-     "sig": "1a22b83049277e8e"
+     "sig": "1796026335000"
     },
     {
      "n": 22,
      "title": "כוח במשא ומתן: כשאתה הצד \"החלש\"",
      "date": "2026-12-07",
      "file": "22.html",
-     "sig": "1a24f8a878faea23"
+     "sig": "1796630807000"
     }
    ]
   },
@@ -492,14 +492,14 @@
      "title": "סדר דין פלילי + יחסי ממון בין בני זוג",
      "date": "2026-12-03",
      "file": "05.html",
-     "sig": "1a23c9ab4135bc5d"
+     "sig": "1796313099000"
     },
     {
      "n": 6,
      "title": "חוק בתי המשפט + דיני חברות",
      "date": "2026-12-10",
      "file": "06.html",
-     "sig": "1a260a67154171b6"
+     "sig": "1796917848000"
     }
    ]
   },
@@ -753,84 +753,84 @@
      "title": "NCLEX: Bloodborne Exposure (Safety & IPC) · CSMLS: Sigma Metrics & QC Rules",
      "date": "2026-11-30",
      "file": "035.html",
-     "sig": "1a22ac30a091af73"
+     "sig": "1796013753000"
     },
     {
      "n": 36,
      "title": "NCLEX: Health Promotion (osteoporosis) · CSMLS: Transfusion (platelet refractoriness/CCI)",
      "date": "2026-12-01",
      "file": "036.html",
-     "sig": "1a22fe85e339b07a"
+     "sig": "1796100086000"
     },
     {
      "n": 37,
      "title": "NCLEX: Reduction of Risk – Compartment Syndrome (Bow-Tie) · CSMLS: Parasitology – Malaria Smear",
      "date": "2026-12-02",
      "file": "037.html",
-     "sig": "1a2350ff3a6f6f54"
+     "sig": "1796186565000"
     },
     {
      "n": 38,
      "title": "NCLEX: Vancomycin Infusion Reaction · CSMLS: Pseudohyponatremia (Indirect vs Direct ISE)",
      "date": "2026-12-03",
      "file": "038.html",
-     "sig": "1a23a35f243053b6"
+     "sig": "1796272942000"
     },
     {
      "n": 39,
      "title": "NCLEX: Psychosocial – Intimate Partner Violence (SATA) · CSMLS: Coagulation – von Willebrand Disease Typing",
      "date": "2026-12-04",
      "file": "039.html",
-     "sig": "1a23f5bcc6f9233c"
+     "sig": "1796359309000"
     },
     {
      "n": 40,
      "title": "NCLEX: Management of Care (NGN Matrix) · CSMLS: Histotechnology (Decalcification)",
      "date": "2026-12-05",
      "file": "040.html",
-     "sig": "1a244826e5071b18"
+     "sig": "1796445727000"
     },
     {
      "n": 41,
      "title": "NCLEX: Autonomic dysreflexia · CSMLS: Ammonia specimen handling",
      "date": "2026-12-06",
      "file": "041.html",
-     "sig": "1a249a928dab1085"
+     "sig": "1796532149000"
     },
     {
      "n": 42,
      "title": "NCLEX: Measles precautions · CSMLS: Antigen-negative units",
      "date": "2026-12-07",
      "file": "042.html",
-     "sig": "1a24ecd52aceb22c"
+     "sig": "1796618407000"
     },
     {
      "n": 43,
      "title": "NCLEX: Enteral nutrition · CSMLS: Susceptibility-testing QC",
      "date": "2026-12-08",
      "file": "043.html",
-     "sig": "1a253f443210d311"
+     "sig": "1796704845000"
     },
     {
      "n": 44,
      "title": "NCLEX: Health Promotion (safe infant sleep, SATA) · CSMLS: Chemistry (prolactin hook effect)",
      "date": "2026-12-09",
      "file": "044.html",
-     "sig": "1a2591b2bfd76fc3"
+     "sig": "1796791278000"
     },
     {
      "n": 45,
      "title": "NCLEX: Pharmacological Therapies · CSMLS: Hematology",
      "date": "2026-12-10",
      "file": "045.html",
-     "sig": "1a25e42e87223e7f"
+     "sig": "1796877770000"
     },
     {
      "n": 46,
      "title": "NCLEX: Post–liver biopsy bleeding · CSMLS: Congo red section thickness",
      "date": "2026-12-11",
      "file": "046.html",
-     "sig": "1a263675eb0094f1"
+     "sig": "1796964047000"
     }
    ]
   },
@@ -853,7 +853,7 @@
      "title": "البنى المتقدمة: خمسة هياكل ومتى تختار كلًّا منها",
      "date": "2026-12-01",
      "file": "02.html",
-     "sig": "1a2327ece939b597"
+     "sig": "1796143499000"
     }
    ]
   },
@@ -876,14 +876,14 @@
      "title": "اعرف نفسك قبل أن تختار",
      "date": "2026-12-01",
      "file": "02.html",
-     "sig": "1a232b8c1340d5aa"
+     "sig": "1796147296000"
     },
     {
      "n": 3,
      "title": "معايير اختيار الشريك والتوافق",
      "date": "2026-12-08",
      "file": "03.html",
-     "sig": "1a256c553b05f3e0"
+     "sig": "1796752099000"
     }
    ]
   },
@@ -941,14 +941,14 @@
      "title": "نسب جسم الإنسان بعدد الرؤوس والهيكل العصوي",
      "date": "2026-12-04",
      "file": "07.html",
-     "sig": "1a23fca7f7a66a58"
+     "sig": "1796366563000"
     },
     {
      "n": 8,
      "title": "رسم الحركة (Gesture)",
      "date": "2026-12-11",
      "file": "08.html",
-     "sig": "1a263d68ffe9381d"
+     "sig": "1796971334000"
     }
    ]
   },
@@ -965,22 +965,6 @@
      "date": "2026-11-15",
      "file": "01.html",
      "sig": "1a1de08d57fd8335"
-    }
-   ]
-  },
-  {
-   "id": "xf5b74c",
-   "title": "قواعد الإنجليزية",
-   "icon": "📘",
-   "color": "#475569",
-   "desc": "",
-   "lessons": [
-    {
-     "n": 1,
-     "title": "The Verb \"To Be\" (am / is / are)",
-     "date": "2026-12-11",
-     "file": "01.html",
-     "sig": "1a2639980f52d431"
     }
    ]
   },
@@ -1046,6 +1030,22 @@
      "date": "2026-12-10",
      "file": "08.html",
      "sig": "jung-series-2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "xf5b74c",
+   "title": "قواعد الإنجليزية",
+   "icon": "📘",
+   "color": "#475569",
+   "desc": "",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "The Verb \"To Be\" (am / is / are)",
+     "date": "2026-12-11",
+     "file": "01.html",
+     "sig": "1796967331000"
     }
    ]
   }

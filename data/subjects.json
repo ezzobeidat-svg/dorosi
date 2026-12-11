@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:07:02.341Z",
+ "updated": "2026-12-11T08:22:09.308Z",
  "subjects": [
   {
    "id": "philosophy",
@@ -62,7 +62,7 @@
      "title": "الذرّيون: لوقيبوس وديموقريطس",
      "date": "2026-12-09",
      "file": "08.html",
-     "sig": "1a259572cfa88a8c"
+     "sig": "1796795213000"
     }
    ]
   },
@@ -283,7 +283,7 @@
      "title": "כוח במשא ומתן: כשאתה הצד \"החלש\"",
      "date": "2026-12-07",
      "file": "22.html",
-     "sig": "1a24f8a878faea23"
+     "sig": "1796630807000"
     }
    ]
   },
@@ -499,7 +499,7 @@
      "title": "חוק בתי המשפט + דיני חברות",
      "date": "2026-12-10",
      "file": "06.html",
-     "sig": "1a260a67154171b6"
+     "sig": "1796917848000"
     }
    ]
   },
@@ -795,42 +795,42 @@
      "title": "NCLEX: Autonomic dysreflexia · CSMLS: Ammonia specimen handling",
      "date": "2026-12-06",
      "file": "041.html",
-     "sig": "1a249a928dab1085"
+     "sig": "1796532149000"
     },
     {
      "n": 42,
      "title": "NCLEX: Measles precautions · CSMLS: Antigen-negative units",
      "date": "2026-12-07",
      "file": "042.html",
-     "sig": "1a24ecd52aceb22c"
+     "sig": "1796618407000"
     },
     {
      "n": 43,
      "title": "NCLEX: Enteral nutrition · CSMLS: Susceptibility-testing QC",
      "date": "2026-12-08",
      "file": "043.html",
-     "sig": "1a253f443210d311"
+     "sig": "1796704845000"
     },
     {
      "n": 44,
      "title": "NCLEX: Health Promotion (safe infant sleep, SATA) · CSMLS: Chemistry (prolactin hook effect)",
      "date": "2026-12-09",
      "file": "044.html",
-     "sig": "1a2591b2bfd76fc3"
+     "sig": "1796791278000"
     },
     {
      "n": 45,
      "title": "NCLEX: Pharmacological Therapies · CSMLS: Hematology",
      "date": "2026-12-10",
      "file": "045.html",
-     "sig": "1a25e42e87223e7f"
+     "sig": "1796877770000"
     },
     {
      "n": 46,
      "title": "NCLEX: Post–liver biopsy bleeding · CSMLS: Congo red section thickness",
      "date": "2026-12-11",
      "file": "046.html",
-     "sig": "1a263675eb0094f1"
+     "sig": "1796964047000"
     }
    ]
   },
@@ -883,7 +883,7 @@
      "title": "معايير اختيار الشريك والتوافق",
      "date": "2026-12-08",
      "file": "03.html",
-     "sig": "1a256c553b05f3e0"
+     "sig": "1796752099000"
     }
    ]
   },
@@ -948,7 +948,7 @@
      "title": "رسم الحركة (Gesture)",
      "date": "2026-12-11",
      "file": "08.html",
-     "sig": "1a263d68ffe9381d"
+     "sig": "1796971334000"
     }
    ]
   },
@@ -965,22 +965,6 @@
      "date": "2026-11-15",
      "file": "01.html",
      "sig": "1794726481000"
-    }
-   ]
-  },
-  {
-   "id": "xf5b74c",
-   "title": "قواعد الإنجليزية",
-   "icon": "📘",
-   "color": "#475569",
-   "desc": "",
-   "lessons": [
-    {
-     "n": 1,
-     "title": "The Verb \"To Be\" (am / is / are)",
-     "date": "2026-12-11",
-     "file": "01.html",
-     "sig": "1a2639980f52d431"
     }
    ]
   },
@@ -1046,6 +1030,22 @@
      "date": "2026-12-10",
      "file": "08.html",
      "sig": "jung-series-2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "xf5b74c",
+   "title": "قواعد الإنجليزية",
+   "icon": "📘",
+   "color": "#475569",
+   "desc": "",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "The Verb \"To Be\" (am / is / are)",
+     "date": "2026-12-11",
+     "file": "01.html",
+     "sig": "1796967331000"
     }
    ]
   }

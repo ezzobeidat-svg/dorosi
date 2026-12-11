@@ -77,7 +77,7 @@ async function viewCards(sid) {
   const queue = all.filter(due).sort(() => Math.random() - .5).slice(0, 20);
   const subjChips = SUBJECTS.filter(s => s.lessons.some(l => state.done[lid(s.id, l.n)]))
     .map(s => `<button class="chip ${sid === s.id ? 'on' : ''}" onclick="go('#/cards/${s.id}')">${s.icon} ${esc(s.title)}</button>`).join('');
-  const head = `<div class="crumbs"><a onclick="go('#/')">الرئيسية</a> ‹ بطاقات المراجعة</div>
+  const head = `<div class="crumbs"><a onclick="go('#/')">المكتبة</a> ‹ بطاقات المراجعة</div>
     <h2>🃏 بطاقات المراجعة</h2>
     <div class="filters" style="margin-bottom:12px"><button class="chip ${!sid ? 'on' : ''}" onclick="go('#/cards')">كل المواد</button>${subjChips}</div>`;
   if (!all.length) { $app.innerHTML = head + '<div class="empty">البطاقات تُصنع تلقائيًا من الدروس التي علّمتها «تمت دراسته». ادرس درسًا وعلّمه ثم ارجع هنا.</div>'; return; }
@@ -176,7 +176,7 @@ function rowHtml(x, extra) {
 function viewFav() {
   setColor(null);
   const items = allLessons().filter(x => state.fav[x.k]).sort((a, b) => state.fav[b.k] - state.fav[a.k]);
-  $app.innerHTML = `<div class="crumbs"><a onclick="go('#/')">الرئيسية</a> ‹ المفضّلة</div><h2>⭐ المفضّلة (${items.length})</h2>
+  $app.innerHTML = `<div class="crumbs"><a onclick="go('#/')">المكتبة</a> ‹ المفضّلة</div><h2>⭐ المفضّلة (${items.length})</h2>
     <div class="list">${items.map(x => rowHtml(x)).join('') || '<div class="empty">اضغط ☆ في أي درس لإضافته هنا</div>'}</div>`;
 }
 
@@ -202,7 +202,7 @@ async function viewToday() {
   setColor(null);
   const nx = nextLessons(6), rv = reviewLesson(), dn = await dueCount(), st = streak();
   const done7 = Object.values(state.done).filter(t => Date.now() - new Date(t).getTime() < 7 * 864e5).length;
-  $app.innerHTML = `<div class="crumbs"><a onclick="go('#/')">الرئيسية</a> ‹ اليوم</div>
+  $app.innerHTML = `<div class="crumbs"><a onclick="go('#/')">المكتبة</a> ‹ اليوم</div>
   <h2>☀️ خطة اليوم</h2>
   <div class="today">
     <div class="tcell"><div class="tbig">🔥 ${st}</div><div>أيام متتالية</div></div>
@@ -223,7 +223,7 @@ async function viewStats() {
   const cards = await studiedCards(), mastered = cards.filter(c => (state.srs[c.id] || {}).b >= 5).length;
   const notesN = Object.values(state.notes).filter(t => (t || '').trim()).length;
   let D = 0, T = 0; SUBJECTS.forEach(s => { const x = stats(s); D += x.d; T += x.t; });
-  $app.innerHTML = `<div class="crumbs"><a onclick="go('#/')">الرئيسية</a> ‹ إحصائياتي</div><h2>📊 إحصائياتي</h2>
+  $app.innerHTML = `<div class="crumbs"><a onclick="go('#/')">المكتبة</a> ‹ إحصائياتي</div><h2>📊 إحصائياتي</h2>
   <div class="today">
     <div class="tcell"><div class="tbig">${D}/${T}</div><div>دروس مدروسة</div></div>
     <div class="tcell"><div class="tbig">🔥 ${streak()}</div><div>أيام متتالية</div></div>

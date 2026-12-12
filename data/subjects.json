@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:25:31.622Z",
+ "updated": "2026-12-12T01:04:15.206Z",
  "subjects": [
   {
    "id": "philosophy",
@@ -48,21 +48,21 @@
      "title": "بارمنيدس وزينون: الوجود الذي لا يتغيّر وأخيل والسلحفاة",
      "date": "2026-11-25",
      "file": "06.html",
-     "sig": "1795585611000"
+     "sig": "1a2113e1f5164aa1"
     },
     {
      "n": 7,
      "title": "إمبيدوكليس وأنكساغوراس: العناصر الأربعة، الحبّ والكراهية، والعقل",
      "date": "2026-12-02",
      "file": "07.html",
-     "sig": "1796190651000"
+     "sig": "1a2354e4bbcd3fb0"
     },
     {
      "n": 8,
      "title": "الذرّيون: لوقيبوس وديموقريطس",
      "date": "2026-12-09",
      "file": "08.html",
-     "sig": "1796795213000"
+     "sig": "1a259572cfa88a8c"
     }
    ]
   },
@@ -113,14 +113,14 @@
      "title": "بابل وشريعة حمورابي",
      "date": "2026-11-28",
      "file": "06.html",
-     "sig": "1795840679000"
+     "sig": "1a220722529a3d76"
     },
     {
      "n": 7,
      "title": "آشور، الإمبراطورية الحديدية",
      "date": "2026-12-05",
      "file": "07.html",
-     "sig": "1796445467000"
+     "sig": "1a2447e7b7b01cd4"
     }
    ]
   },
@@ -269,21 +269,21 @@
      "title": "משא ומתן בכתב ובערוצים דיגיטליים",
      "date": "2026-11-23",
      "file": "20.html",
-     "sig": "1795421140000,1795421291000"
+     "sig": "1a207707efe4706c,1a20772ca9b4af4a"
     },
     {
      "n": 21,
      "title": "אתיקה במשא ומתן: בלוף, הסתרת מידע ושקר (חלק 2/2)",
      "date": "2026-11-30",
      "file": "21.html",
-     "sig": "1796026335000"
+     "sig": "1a22b83049277e8e"
     },
     {
      "n": 22,
      "title": "כוח במשא ומתן: כשאתה הצד \"החלש\"",
      "date": "2026-12-07",
      "file": "22.html",
-     "sig": "1796630807000"
+     "sig": "1a24f8a878faea23"
     }
    ]
   },
@@ -485,21 +485,21 @@
      "title": "סדר דין אזרחי + דיני ירושה",
      "date": "2026-11-26",
      "file": "04.html",
-     "sig": "1795708179000"
+     "sig": "1a2188c59e26fcf1"
     },
     {
      "n": 5,
      "title": "סדר דין פלילי + יחסי ממון בין בני זוג",
      "date": "2026-12-03",
      "file": "05.html",
-     "sig": "1796313099000"
+     "sig": "1a23c9ab4135bc5d"
     },
     {
      "n": 6,
      "title": "חוק בתי המשפט + דיני חברות",
      "date": "2026-12-10",
      "file": "06.html",
-     "sig": "1796917848000"
+     "sig": "1a260a67154171b6"
     }
    ]
   },
@@ -704,133 +704,133 @@
      "title": "NCLEX: Safety & Infection Control (TB transport) · CSMLS: Chemistry – Bilirubin interpretation",
      "date": "2026-11-23",
      "file": "028.html",
-     "sig": "1795408891000"
+     "sig": "1a206b597d1704a1"
     },
     {
      "n": 29,
      "title": "NCLEX: Reduction of Risk (TUR syndrome, NGN cloze) · CSMLS: Professional Practice (amended report)",
      "date": "2026-11-24",
      "file": "029.html",
-     "sig": "1795495340000"
+     "sig": "1a20bdcb5bf4ff30"
     },
     {
      "n": 30,
      "title": "NCLEX: Psychosocial (splitting in BPD) · CSMLS: Transfusion (ABO discrepancy A2/anti-A1)",
      "date": "2026-11-25",
      "file": "030.html",
-     "sig": "1795581762000"
+     "sig": "1a2110364c2b835f"
     },
     {
      "n": 31,
      "title": "NCLEX: Opioid respiratory depression (PCA) · CSMLS: Histotech tissue processing",
      "date": "2026-11-26",
      "file": "031.html",
-     "sig": "1795668061000"
+     "sig": "1a2162833362b051"
     },
     {
      "n": 32,
      "title": "NCLEX: Management of Care (Informed refusal – SATA) · CSMLS: Microbiology (mCIM/eCIM carbapenemase)",
      "date": "2026-11-27",
      "file": "032.html",
-     "sig": "1795754489000"
+     "sig": "1a21b4efd7dc0ae6"
     },
     {
      "n": 33,
      "title": "NCLEX: End-of-Life Comfort Care (NGN Matrix) · CSMLS: Acid–Base Interpretation",
      "date": "2026-11-28",
      "file": "033.html",
-     "sig": "1795840889000"
+     "sig": "1a220755830a4ee4"
     },
     {
      "n": 34,
      "title": "NCLEX: Physiological Adaptation (adrenal crisis) · CSMLS: Hematology (APL/DIC)",
      "date": "2026-11-29",
      "file": "034.html",
-     "sig": "1795927286000"
+     "sig": "1a2259ba67ff2594"
     },
     {
      "n": 35,
      "title": "NCLEX: Bloodborne Exposure (Safety & IPC) · CSMLS: Sigma Metrics & QC Rules",
      "date": "2026-11-30",
      "file": "035.html",
-     "sig": "1796013753000"
+     "sig": "1a22ac30a091af73"
     },
     {
      "n": 36,
      "title": "NCLEX: Health Promotion (osteoporosis) · CSMLS: Transfusion (platelet refractoriness/CCI)",
      "date": "2026-12-01",
      "file": "036.html",
-     "sig": "1796100086000"
+     "sig": "1a22fe85e339b07a"
     },
     {
      "n": 37,
      "title": "NCLEX: Reduction of Risk – Compartment Syndrome (Bow-Tie) · CSMLS: Parasitology – Malaria Smear",
      "date": "2026-12-02",
      "file": "037.html",
-     "sig": "1796186565000"
+     "sig": "1a2350ff3a6f6f54"
     },
     {
      "n": 38,
      "title": "NCLEX: Vancomycin Infusion Reaction · CSMLS: Pseudohyponatremia (Indirect vs Direct ISE)",
      "date": "2026-12-03",
      "file": "038.html",
-     "sig": "1796272942000"
+     "sig": "1a23a35f243053b6"
     },
     {
      "n": 39,
      "title": "NCLEX: Psychosocial – Intimate Partner Violence (SATA) · CSMLS: Coagulation – von Willebrand Disease Typing",
      "date": "2026-12-04",
      "file": "039.html",
-     "sig": "1796359309000"
+     "sig": "1a23f5bcc6f9233c"
     },
     {
      "n": 40,
      "title": "NCLEX: Management of Care (NGN Matrix) · CSMLS: Histotechnology (Decalcification)",
      "date": "2026-12-05",
      "file": "040.html",
-     "sig": "1796445727000"
+     "sig": "1a244826e5071b18"
     },
     {
      "n": 41,
      "title": "NCLEX: Autonomic dysreflexia · CSMLS: Ammonia specimen handling",
      "date": "2026-12-06",
      "file": "041.html",
-     "sig": "1796532149000"
+     "sig": "1a249a928dab1085"
     },
     {
      "n": 42,
      "title": "NCLEX: Measles precautions · CSMLS: Antigen-negative units",
      "date": "2026-12-07",
      "file": "042.html",
-     "sig": "1796618407000"
+     "sig": "1a24ecd52aceb22c"
     },
     {
      "n": 43,
      "title": "NCLEX: Enteral nutrition · CSMLS: Susceptibility-testing QC",
      "date": "2026-12-08",
      "file": "043.html",
-     "sig": "1796704845000"
+     "sig": "1a253f443210d311"
     },
     {
      "n": 44,
      "title": "NCLEX: Health Promotion (safe infant sleep, SATA) · CSMLS: Chemistry (prolactin hook effect)",
      "date": "2026-12-09",
      "file": "044.html",
-     "sig": "1796791278000"
+     "sig": "1a2591b2bfd76fc3"
     },
     {
      "n": 45,
      "title": "NCLEX: Pharmacological Therapies · CSMLS: Hematology",
      "date": "2026-12-10",
      "file": "045.html",
-     "sig": "1796877770000"
+     "sig": "1a25e42e87223e7f"
     },
     {
      "n": 46,
      "title": "NCLEX: Post–liver biopsy bleeding · CSMLS: Congo red section thickness",
      "date": "2026-12-11",
      "file": "046.html",
-     "sig": "1796964047000"
+     "sig": "1a263675eb0094f1"
     }
    ]
   },
@@ -853,7 +853,7 @@
      "title": "البنى المتقدمة: خمسة هياكل ومتى تختار كلًّا منها",
      "date": "2026-12-01",
      "file": "02.html",
-     "sig": "1796143499000"
+     "sig": "1a2327ece939b597"
     }
    ]
   },
@@ -869,21 +869,21 @@
      "title": "ما الذي يجعل العلاقة تدوم؟",
      "date": "2026-11-24",
      "file": "01.html",
-     "sig": "1795542426000"
+     "sig": "1a20eab298e99219"
     },
     {
      "n": 2,
      "title": "اعرف نفسك قبل أن تختار",
      "date": "2026-12-01",
      "file": "02.html",
-     "sig": "1796147296000"
+     "sig": "1a232b8c1340d5aa"
     },
     {
      "n": 3,
      "title": "معايير اختيار الشريك والتوافق",
      "date": "2026-12-08",
      "file": "03.html",
-     "sig": "1796752099000"
+     "sig": "1a256c553b05f3e0"
     }
    ]
   },
@@ -934,21 +934,21 @@
      "title": "القياس والنِّسب بالعين وبالقلم (Sight-Size)",
      "date": "2026-11-27",
      "file": "06.html",
-     "sig": "1795761777000"
+     "sig": "1a21bbe34cf9f00e"
     },
     {
      "n": 7,
      "title": "نسب جسم الإنسان بعدد الرؤوس والهيكل العصوي",
      "date": "2026-12-04",
      "file": "07.html",
-     "sig": "1796366563000"
+     "sig": "1a23fca7f7a66a58"
     },
     {
      "n": 8,
      "title": "رسم الحركة (Gesture)",
      "date": "2026-12-11",
      "file": "08.html",
-     "sig": "1796971334000"
+     "sig": "1a263d68ffe9381d"
     }
    ]
   },
@@ -965,6 +965,22 @@
      "date": "2026-11-15",
      "file": "01.html",
      "sig": "1a1de08d57fd8335"
+    }
+   ]
+  },
+  {
+   "id": "xf5b74c",
+   "title": "قواعد الإنجليزية",
+   "icon": "📘",
+   "color": "#475569",
+   "desc": "",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "The Verb \"To Be\" (am / is / are)",
+     "date": "2026-12-11",
+     "file": "01.html",
+     "sig": "1a2639980f52d431"
     }
    ]
   },
@@ -1030,22 +1046,6 @@
      "date": "2026-12-10",
      "file": "08.html",
      "sig": "jung-series-2026-12-10"
-    }
-   ]
-  },
-  {
-   "id": "xf5b74c",
-   "title": "قواعد الإنجليزية",
-   "icon": "📘",
-   "color": "#475569",
-   "desc": "",
-   "lessons": [
-    {
-     "n": 1,
-     "title": "The Verb \"To Be\" (am / is / are)",
-     "date": "2026-12-11",
-     "file": "01.html",
-     "sig": "1796967331000"
     }
    ]
   }

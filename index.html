@@ -261,6 +261,11 @@ let SUBJECTS=[], OVERRIDES={}; const mdCache={};
 async function loadIndex(){
   const r=await fetch('data/subjects.json',{cache:'no-cache'}); SUBJECTS=(await r.json()).subjects;
   try{const o=await fetch('data/overrides.json',{cache:'no-cache'});if(o.ok)OVERRIDES=await o.json();}catch(e){}
+  try{const st=await fetch('data/subject-style.json',{cache:'no-cache'});if(st.ok){const m=await st.json();
+    const pal=['#0f766e','#9333ea','#c2410c','#4d7c0f','#be185d','#1d4ed8','#a16207','#0e7490'];
+    SUBJECTS.forEach((x,i)=>{const o=m[x.title]||Object.entries(m).find(([k])=>x.title.includes(k))?.[1];
+      if(o)Object.assign(x,{icon:o.icon||x.icon,color:o.color||x.color,desc:x.desc||o.desc||''});
+      else if(x.color==='#475569'){let h=0;for(const ch of x.title)h=(h*31+ch.charCodeAt(0))>>>0;x.color=pal[h%pal.length];}});}}catch(e){}
 }
 async function loadMd(subj,lesson){
   const k=lid(subj.id,lesson.n); if(mdCache[k]) return mdCache[k];

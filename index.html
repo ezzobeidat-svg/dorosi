@@ -222,6 +222,7 @@ body.dark .toc .row:hover{background:#22302E}
 @media (prefers-reduced-motion:reduce){.spine{transition:none}.spine:hover{transform:none}}
 @media (max-width:600px){article.lesson{padding:20px 16px}article.lesson.md{font-size:18px}.cover h2{font-size:25px}.spine{width:52px}}
 </style>
+<link rel="stylesheet" href="print-tools.css">
 </head>
 <body>
 <header class="topbar">
@@ -236,6 +237,8 @@ body.dark .toc .row:hover{background:#22302E}
     <button onclick="go('#/fav')">⭐ المفضّلة</button>
     <button onclick="go('#/stats')">📊 إحصائياتي</button>
     <button onclick="go('#/notes')">📝 كل ملاحظاتي</button>
+    <button onclick="go('#/hl')">🖍️ ما ظلّلته</button>
+    <button onclick="go('#/print')">🖨️ طباعة دروس مختارة</button>
     <button onclick="toggleDark()">🌙 الوضع الليلي</button>
     <button onclick="cloudSetup()">☁️ الحفظ في GitHub <span id="cloudState"></span></button>
     <button id="installBtn" onclick="installApp()">📲 تثبيت التطبيق على الهاتف</button>
@@ -326,6 +329,7 @@ function viewSubject(id){
       <button class="chip ${filter==='todo'?'on':''}" onclick="setFilter('todo','${s.id}')">لم أدرسه (${x.t-x.d})</button>
       <button class="chip ${filter==='done'?'on':''}" onclick="setFilter('done','${s.id}')">تمت دراسته (${x.d})</button>
       <button class="chip" onclick="printSubject('${s.id}')">🖨️ المادة كاملة PDF</button>
+      <button class="chip" onclick="go('#/print/s/${s.id}')">☑️ اختر دروسًا للطباعة</button>
     </div>
   </div>
   <div class="list toc">${rows.length?rows.map(l=>{const k=lid(s.id,l.n),d=!!state.done[k],hasNote=!!(state.notes[k]||'').trim();return`
@@ -381,7 +385,7 @@ function viewNotes(){
   setColor(null);
   const items=[];SUBJECTS.forEach(s=>s.lessons.forEach(l=>{const t=(state.notes[lid(s.id,l.n)]||'').trim();if(t)items.push({s,l,t})}));
   $app.innerHTML=`<div class="crumbs"><a onclick="go('#/')">المكتبة</a> ‹ كل ملاحظاتي</div>
-  <h2>📝 كل ملاحظاتي (${items.length})</h2>
+  <div class="subjhead"><h2 style="margin:0">📝 كل ملاحظاتي (${items.length})</h2>${items.length?`<button class="btn" onclick="go('#/print/notes')">🖨️ اطبع ملاحظاتي PDF</button>`:''}</div>
   <div class="list">${items.length?items.map(({s,l,t})=>`
     <div class="row" style="--c:${s.color}" onclick="go('#/l/${s.id}/${l.n}')"><div class="num">${s.icon}</div>
     <div class="t"><b dir="auto">${esc(l.title)}</b><span dir="auto" style="white-space:pre-wrap">${esc(t.slice(0,220))}${t.length>220?'…':''}</span></div></div>`).join(''):'<div class="empty">لم تكتب ملاحظات بعد</div>'}</div>`;
@@ -439,7 +443,7 @@ function exportBackup(){
 }
 document.getElementById('importFile').addEventListener('change',async e=>{
   const f=e.target.files[0];if(!f)return;
-  try{const s=JSON.parse(await f.text());['done','notes','opened'].forEach(k=>state[k]=Object.assign({},state[k],s[k]||{}));save();toast('تم الاسترجاع');route()}catch(err){toast('الملف غير صالح')}
+  try{const s=JSON.parse(await f.text());['done','notes','opened','hl'].forEach(k=>state[k]=Object.assign({},state[k],s[k]||{}));save();toast('تم الاسترجاع');route()}catch(err){toast('الملف غير صالح')}
   e.target.value='';closeMenu();
 });
 
@@ -462,7 +466,7 @@ async function gh(method,body){
 }
 function mergeState(remote){
   if(!remote)return false;let changed=false;
-  if((remote.xAt||0)>(state.xAt||0)){['fav','srs','quiz','log'].forEach(f=>{if(remote[f])state[f]=remote[f]});state.xAt=remote.xAt;changed=true;}
+  if((remote.xAt||0)>(state.xAt||0)){['fav','srs','quiz','log','hl'].forEach(f=>{if(remote[f])state[f]=remote[f]});state.xAt=remote.xAt;changed=true;}
   const keys=new Set([...Object.keys(remote.done||{}),...Object.keys(remote.notes||{}),...Object.keys(remote.meta||{}),...Object.keys(state.done),...Object.keys(state.notes)]);
   state.meta=state.meta||{};
   keys.forEach(k=>{
@@ -483,7 +487,7 @@ async function cloudSync(){
     const f=await gh('GET');
     if(f){cloudSha=f.sha;const changed=mergeState(JSON.parse(b64d(f.content)));
       if(changed){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){};if(!document.querySelector('textarea:focus'))route();}}
-    const body={message:'تحديث التقدّم والملاحظات',content:b64e(JSON.stringify({done:state.done,notes:state.notes,meta:state.meta,fav:state.fav,srs:state.srs,quiz:state.quiz,log:state.log,xAt:state.xAt,saved:new Date().toISOString()},null,1))};
+    const body={message:'تحديث التقدّم والملاحظات',content:b64e(JSON.stringify({done:state.done,notes:state.notes,meta:state.meta,fav:state.fav,srs:state.srs,quiz:state.quiz,log:state.log,hl:state.hl,xAt:state.xAt,saved:new Date().toISOString()},null,1))};
     if(cloudSha)body.sha=cloudSha;
     const res=await gh('PUT',body);cloudSha=res.content.sha;
     setCloudState('✅');cloud.last=Date.now();try{localStorage.setItem(CKEY,JSON.stringify(cloud))}catch(e){}
@@ -534,5 +538,6 @@ window.addEventListener('hashchange',()=>{document.getElementById('q').value='';
 loadIndex().then(()=>{route();if(cloud.token){setCloudState('✅');cloudSync();}}).catch(()=>{$app.innerHTML='<div class="empty">تعذّر تحميل قائمة الدروس</div>'});
 </script>
 <script src="features.js"></script>
+<script src="print-tools.js"></script>
 </body>
 </html>

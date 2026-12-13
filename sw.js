@@ -1,6 +1,6 @@
 // دروسي – يعمل بدون إنترنت: الواجهة من الذاكرة، والدروس من الشبكة أولًا ثم من الذاكرة
-const CACHE = 'dorosi-v5';
-const SHELL = ['./', 'index.html', 'features.js', 'manifest.webmanifest', 'vendor/marked.min.js',
+const CACHE = 'dorosi-v6';
+const SHELL = ['./', 'index.html', 'features.js', 'print-tools.js', 'print-tools.css', 'manifest.webmanifest', 'vendor/marked.min.js',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/favicon.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));

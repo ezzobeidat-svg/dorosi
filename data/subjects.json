@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T22:03:39.039Z",
+ "updated": "2026-12-13T23:25:26.567Z",
  "subjects": [
   {
    "id": "philosophy",
@@ -27,14 +27,14 @@
      "title": "من الأسطورة إلى العقل: طاليس وأنكسيمندريس",
      "date": "2026-11-04",
      "file": "03.html",
-     "sig": "1a1a51bd98c16f66"
+     "sig": "1793771425000"
     },
     {
      "n": 4,
      "title": "أنكسيمانس وفيثاغورس: من «الهواء» إلى «العدد»",
      "date": "2026-11-11",
      "file": "04.html",
-     "sig": "1a1c9259f5ee1fe0"
+     "sig": "1794376044000"
     },
     {
      "n": 5,
@@ -92,7 +92,7 @@
      "title": "الثورة الزراعية",
      "date": "2026-11-07",
      "file": "03.html",
-     "sig": "1a1b44c8cef52b69"
+     "sig": "1794026277000"
     },
     {
      "n": 4,
@@ -255,14 +255,14 @@
      "title": "משא ומתן בין תרבויות: ישיר ועקיף, היררכיה וכבוד",
      "date": "2026-11-02",
      "file": "17.html",
-     "sig": "1a19b5442d977035"
+     "sig": "1793607350000"
     },
     {
      "n": 18,
      "title": "משא ומתן רב-צדדי: קואליציות, סדר שיחות וכללי החלטה",
      "date": "2026-11-09",
      "file": "18.html",
-     "sig": "1a1bf5c52fc7686d"
+     "sig": "1794211857000"
     },
     {
      "n": 19,
@@ -478,14 +478,14 @@
      "title": "דיני ראיות ודיני נזיקין",
      "date": "2026-11-05",
      "file": "02.html",
-     "sig": "1a1ac684680619ad"
+     "sig": "1793893874000"
     },
     {
      "n": 3,
      "title": "אתיקה מקצועית ודיני מקרקעין",
      "date": "2026-11-12",
      "file": "03.html",
-     "sig": "1a1d0743f21a54be"
+     "sig": "1794498639000"
     },
     {
      "n": 4,
@@ -571,77 +571,77 @@
      "title": "NCLEX: Basic Care & Comfort (feeding tube placement) · CSMLS: Microbiology (D-test)",
      "date": "2026-11-03",
      "file": "008.html",
-     "sig": "1a19fb56ef774bc5"
+     "sig": "1793680828000"
     },
     {
      "n": 9,
      "title": "NCLEX: Management of Care (Delegation) · CSMLS: Clinical Chemistry (Biotin Interference)",
      "date": "2026-11-04",
      "file": "009.html",
-     "sig": "1a1a4dc12567b749"
+     "sig": "1793767246000"
     },
     {
      "n": 10,
      "title": "NCLEX: Lithium toxicity (NGN cloze) · CSMLS: Schistocytes & TTP",
      "date": "2026-11-05",
      "file": "010.html",
-     "sig": "1a1aa02ac2b5c5d4"
+     "sig": "1793853662000"
     },
     {
      "n": 11,
      "title": "NCLEX: Cushing's triad & herniation · CSMLS: Brucella lab exposure",
      "date": "2026-11-06",
      "file": "011.html",
-     "sig": "1a1af2aadd455b90"
+     "sig": "1793940170000"
     },
     {
      "n": 12,
      "title": "NCLEX: Post-thyroidectomy hypocalcemia (NGN highlight) · CSMLS: FMH & RhIG dose",
      "date": "2026-11-07",
      "file": "012.html",
-     "sig": "1a1b44f9d8a5677d"
+     "sig": "1794026477000"
     },
     {
      "n": 13,
      "title": "NCLEX: Safe restraint application · CSMLS: PAS-diastase QC failure",
      "date": "2026-11-08",
      "file": "013.html",
-     "sig": "1a1b975344ff7672"
+     "sig": "1794112827000"
     },
     {
      "n": 14,
      "title": "NCLEX: Psychosocial – Alcohol Withdrawal · CSMLS: QC – Westgard R-4s",
      "date": "2026-11-09",
      "file": "014.html",
-     "sig": "1a1be9ca5f39c751"
+     "sig": "1794199297000"
     },
     {
      "n": 15,
      "title": "NCLEX: Basic Care & Comfort (Bow-Tie – Urinary Retention) · CSMLS: Hematology (EDTA Platelet Clumping)",
      "date": "2026-11-10",
      "file": "015.html",
-     "sig": "1a1c3c36b3dc2b2c"
+     "sig": "1794285723000"
     },
     {
      "n": 16,
      "title": "NCLEX: Digoxin toxicity · CSMLS: Acute hemolytic transfusion reaction",
      "date": "2026-11-11",
      "file": "016.html",
-     "sig": "1a1c8ea18657b907"
+     "sig": "1794372146000"
     },
     {
      "n": 17,
      "title": "NCLEX: Health Promotion (infant development) · CSMLS: Pre-analytical (EDTA contamination)",
      "date": "2026-11-12",
      "file": "017.html",
-     "sig": "1a1ce104d68470e0"
+     "sig": "1794458536000"
     },
     {
      "n": 18,
      "title": "NCLEX: CTAS Triage (Mgmt of Care, NGN Matrix) · CSMLS: Irradiated Component Selection",
      "date": "2026-11-13",
      "file": "018.html",
-     "sig": "1a1d3375b01d84f3"
+     "sig": "1794544981000"
     },
     {
      "n": 19,
@@ -934,14 +934,14 @@
      "title": "أساسيات المنظور: نقطة تلاشٍ واحدة ونقطتان",
      "date": "2026-11-06",
      "file": "03.html",
-     "sig": "1a1af9831db3b980"
+     "sig": "1793947347000"
     },
     {
      "n": 4,
      "title": "القيم: سلّم الدرجات والتهشير",
      "date": "2026-11-13",
      "file": "04.html",
-     "sig": "1a1d3a5918575f79"
+     "sig": "1794552203000"
     },
     {
      "n": 5,
@@ -986,45 +986,6 @@
      "date": "2026-11-15",
      "file": "01.html",
      "sig": "1794726481000"
-    }
-   ]
-  },
-  {
-   "id": "xba72bf",
-   "title": "فن الغموض",
-   "icon": "📘",
-   "color": "#475569",
-   "desc": "",
-   "lessons": [
-    {
-     "n": 1,
-     "title": "ما هو الغموض الصحي؟ (الأساس + تقييم ذاتي)",
-     "date": "2026-12-13",
-     "file": "01.html",
-     "sig": "1a2708c93b6e99c4"
-    }
-   ]
-  },
-  {
-   "id": "x59ee29",
-   "title": "الأدوية النفسية",
-   "icon": "📘",
-   "color": "#475569",
-   "desc": "",
-   "lessons": [
-    {
-     "n": 1,
-     "title": "مقدمة (1): النواقل العصبية، المستقبلات، ومسارات الدوبامين",
-     "date": "2026-12-12",
-     "file": "01.html",
-     "sig": "1797074739000"
-    },
-    {
-     "n": 2,
-     "title": "مقدمة (2): الحرائك الدوائية وإنزيمات CYP450 والتدخين",
-     "date": "2026-12-13",
-     "file": "02.html",
-     "sig": "1a26f29659773b3d"
     }
    ]
   },
@@ -1090,6 +1051,45 @@
      "date": "2026-12-10",
      "file": "08.html",
      "sig": "jung-series-2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "xba72bf",
+   "title": "فن الغموض",
+   "icon": "📘",
+   "color": "#475569",
+   "desc": "",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "ما هو الغموض الصحي؟ (الأساس + تقييم ذاتي)",
+     "date": "2026-12-13",
+     "file": "01.html",
+     "sig": "1797184589000"
+    }
+   ]
+  },
+  {
+   "id": "x59ee29",
+   "title": "الأدوية النفسية",
+   "icon": "📘",
+   "color": "#475569",
+   "desc": "",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "مقدمة (1): النواقل العصبية، المستقبلات، ومسارات الدوبامين",
+     "date": "2026-12-12",
+     "file": "01.html",
+     "sig": "1797074739000"
+    },
+    {
+     "n": 2,
+     "title": "مقدمة (2): الحرائك الدوائية وإنزيمات CYP450 والتدخين",
+     "date": "2026-12-13",
+     "file": "02.html",
+     "sig": "1797161310000"
     }
    ]
   },

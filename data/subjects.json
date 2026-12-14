@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:03:36.296Z",
+ "updated": "2026-12-14T05:02:48.831Z",
  "subjects": [
   {
    "id": "philosophy",
@@ -852,6 +852,13 @@
      "date": "2026-12-13",
      "file": "048.html",
      "sig": "1797137213000"
+    },
+    {
+     "n": 49,
+     "title": "NCLEX: Fire Safety (RACE) · CSMLS: SPEP β–γ Bridging",
+     "date": "2026-12-14",
+     "file": "049.html",
+     "sig": "1a272db9a6df9f73"
     }
    ]
   },

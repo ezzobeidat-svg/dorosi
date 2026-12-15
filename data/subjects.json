@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:05:14.661Z",
+ "updated": "2026-12-15T22:25:34.159Z",
  "subjects": [
   {
    "id": "philosophy",
@@ -34,7 +34,7 @@
      "title": "أنكسيمانس وفيثاغورس: من «الهواء» إلى «العدد»",
      "date": "2026-11-11",
      "file": "04.html",
-     "sig": "1a1c9259f5ee1fe0"
+     "sig": "1794376044000"
     },
     {
      "n": 5,
@@ -262,7 +262,7 @@
      "title": "משא ומתן רב-צדדי: קואליציות, סדר שיחות וכללי החלטה",
      "date": "2026-11-09",
      "file": "18.html",
-     "sig": "1a1bf5c52fc7686d"
+     "sig": "1794211857000"
     },
     {
      "n": 19,
@@ -297,7 +297,7 @@
      "title": "תיקון אמון: התנצלות וחזרה לשולחן (2/2)",
      "date": "2026-12-14",
      "file": "23.html",
-     "sig": "1a2739b451faee5c"
+     "sig": "1797235881000"
     }
    ]
   },
@@ -492,7 +492,7 @@
      "title": "אתיקה מקצועית ודיני מקרקעין",
      "date": "2026-11-12",
      "file": "03.html",
-     "sig": "1a1d0743f21a54be"
+     "sig": "1794498639000"
     },
     {
      "n": 4,
@@ -620,35 +620,35 @@
      "title": "NCLEX: Psychosocial – Alcohol Withdrawal · CSMLS: QC – Westgard R-4s",
      "date": "2026-11-09",
      "file": "014.html",
-     "sig": "1a1be9ca5f39c751"
+     "sig": "1794199297000"
     },
     {
      "n": 15,
      "title": "NCLEX: Basic Care & Comfort (Bow-Tie – Urinary Retention) · CSMLS: Hematology (EDTA Platelet Clumping)",
      "date": "2026-11-10",
      "file": "015.html",
-     "sig": "1a1c3c36b3dc2b2c"
+     "sig": "1794285723000"
     },
     {
      "n": 16,
      "title": "NCLEX: Digoxin toxicity · CSMLS: Acute hemolytic transfusion reaction",
      "date": "2026-11-11",
      "file": "016.html",
-     "sig": "1a1c8ea18657b907"
+     "sig": "1794372146000"
     },
     {
      "n": 17,
      "title": "NCLEX: Health Promotion (infant development) · CSMLS: Pre-analytical (EDTA contamination)",
      "date": "2026-11-12",
      "file": "017.html",
-     "sig": "1a1ce104d68470e0"
+     "sig": "1794458536000"
     },
     {
      "n": 18,
      "title": "NCLEX: CTAS Triage (Mgmt of Care, NGN Matrix) · CSMLS: Irradiated Component Selection",
      "date": "2026-11-13",
      "file": "018.html",
-     "sig": "1a1d3375b01d84f3"
+     "sig": "1794544981000"
     },
     {
      "n": 19,
@@ -865,14 +865,14 @@
      "title": "NCLEX: Fire Safety (RACE) · CSMLS: SPEP β–γ Bridging",
      "date": "2026-12-14",
      "file": "049.html",
-     "sig": "1a272db9a6df9f73"
+     "sig": "1797223322000"
     },
     {
      "n": 50,
      "title": "NCLEX: Physiological Adaptation (NGN highlight – PE) · CSMLS: Hematology (G6PD deficiency)",
      "date": "2026-12-15",
      "file": "050.html",
-     "sig": "1a27802d7ca976ff"
+     "sig": "1797309779000"
     }
    ]
   },
@@ -932,7 +932,7 @@
      "title": "العلامات الحمراء والخضراء",
      "date": "2026-12-15",
      "file": "04.html",
-     "sig": "1a27acfcbdd9e9e6"
+     "sig": "1797356765000"
     }
    ]
   },
@@ -969,7 +969,7 @@
      "title": "القيم: سلّم الدرجات والتهشير",
      "date": "2026-11-13",
      "file": "04.html",
-     "sig": "1a1d3a5918575f79"
+     "sig": "1794552203000"
     },
     {
      "n": 5,
@@ -1020,120 +1020,7 @@
      "title": "الحوار الداخلي ومتلازمة المحتال",
      "date": "2026-12-15",
      "file": "02.html",
-     "sig": "1a278840c50e2128"
-    }
-   ]
-  },
-  {
-   "id": "x59ee29",
-   "title": "الأدوية النفسية",
-   "icon": "📘",
-   "color": "#475569",
-   "desc": "",
-   "lessons": [
-    {
-     "n": 1,
-     "title": "مقدمة (1): النواقل العصبية، المستقبلات، ومسارات الدوبامين",
-     "date": "2026-12-12",
-     "file": "01.html",
-     "sig": "1797074739000"
-    },
-    {
-     "n": 2,
-     "title": "مقدمة (2): الحرائك الدوائية وإنزيمات CYP450 والتدخين",
-     "date": "2026-12-13",
-     "file": "02.html",
-     "sig": "1a26f29659773b3d"
-    },
-    {
-     "n": 3,
-     "title": "مدخل إلى مضادات الذهان من الجيل الأول",
-     "date": "2026-12-14",
-     "file": "03.html",
-     "sig": "1a2744de023805d3"
-    },
-    {
-     "n": 4,
-     "title": "هالوبيريدول (Haloperidol)",
-     "date": "2026-12-15",
-     "file": "04.html",
-     "sig": "1a279749136fac13"
-    }
-   ]
-  },
-  {
-   "id": "xf5b74c",
-   "title": "قواعد الإنجليزية",
-   "icon": "📘",
-   "color": "#475569",
-   "desc": "",
-   "lessons": [
-    {
-     "n": 1,
-     "title": "The Verb \"To Be\" (am / is / are)",
-     "date": "2026-12-11",
-     "file": "01.html",
-     "sig": "1796967331000"
-    },
-    {
-     "n": 2,
-     "title": "Subject & Object Pronouns",
-     "date": "2026-12-12",
-     "file": "02.html",
-     "sig": "1797053715000"
-    },
-    {
-     "n": 3,
-     "title": "Articles: a / an / the",
-     "date": "2026-12-13",
-     "file": "03.html",
-     "sig": "1797140087000"
-    },
-    {
-     "n": 4,
-     "title": "Plural Nouns (جمع الأسماء)",
-     "date": "2026-12-14",
-     "file": "04.html",
-     "sig": "1a2730cf79123004"
-    },
-    {
-     "n": 5,
-     "title": "Present Simple (المضارع البسيط)",
-     "date": "2026-12-15",
-     "file": "05.html",
-     "sig": "1a27832c9cf0c375"
-    }
-   ]
-  },
-  {
-   "id": "xcd6ffb",
-   "title": "تخطيط القلب",
-   "icon": "📘",
-   "color": "#475569",
-   "desc": "",
-   "lessons": [
-    {
-     "n": 1,
-     "title": "تشريح الجهاز الكهربائي للقلب وما هو ECG",
-     "date": "2026-12-14",
-     "file": "01.html",
-     "sig": "1a275b405e45f902"
-    }
-   ]
-  },
-  {
-   "id": "xba72bf",
-   "title": "فن الغموض",
-   "icon": "📘",
-   "color": "#475569",
-   "desc": "",
-   "lessons": [
-    {
-     "n": 1,
-     "title": "ما هو الغموض الصحي؟ (الأساس + تقييم ذاتي)",
-     "date": "2026-12-13",
-     "file": "01.html",
-     "sig": "1a2708c93b6e99c4"
+     "sig": "1797318246000"
     }
    ]
   },
@@ -1199,6 +1086,119 @@
      "date": "2026-12-10",
      "file": "08.html",
      "sig": "jung-series-2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "x59ee29",
+   "title": "الأدوية النفسية",
+   "icon": "📘",
+   "color": "#475569",
+   "desc": "",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "مقدمة (1): النواقل العصبية، المستقبلات، ومسارات الدوبامين",
+     "date": "2026-12-12",
+     "file": "01.html",
+     "sig": "1797074739000"
+    },
+    {
+     "n": 2,
+     "title": "مقدمة (2): الحرائك الدوائية وإنزيمات CYP450 والتدخين",
+     "date": "2026-12-13",
+     "file": "02.html",
+     "sig": "1797161310000"
+    },
+    {
+     "n": 3,
+     "title": "مدخل إلى مضادات الذهان من الجيل الأول",
+     "date": "2026-12-14",
+     "file": "03.html",
+     "sig": "1797247588000"
+    },
+    {
+     "n": 4,
+     "title": "هالوبيريدول (Haloperidol)",
+     "date": "2026-12-15",
+     "file": "04.html",
+     "sig": "1797334009000"
+    }
+   ]
+  },
+  {
+   "id": "xf5b74c",
+   "title": "قواعد الإنجليزية",
+   "icon": "📘",
+   "color": "#475569",
+   "desc": "",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "The Verb \"To Be\" (am / is / are)",
+     "date": "2026-12-11",
+     "file": "01.html",
+     "sig": "1796967331000"
+    },
+    {
+     "n": 2,
+     "title": "Subject & Object Pronouns",
+     "date": "2026-12-12",
+     "file": "02.html",
+     "sig": "1797053715000"
+    },
+    {
+     "n": 3,
+     "title": "Articles: a / an / the",
+     "date": "2026-12-13",
+     "file": "03.html",
+     "sig": "1797140087000"
+    },
+    {
+     "n": 4,
+     "title": "Plural Nouns (جمع الأسماء)",
+     "date": "2026-12-14",
+     "file": "04.html",
+     "sig": "1797226557000"
+    },
+    {
+     "n": 5,
+     "title": "Present Simple (المضارع البسيط)",
+     "date": "2026-12-15",
+     "file": "05.html",
+     "sig": "1797312922000"
+    }
+   ]
+  },
+  {
+   "id": "xcd6ffb",
+   "title": "تخطيط القلب",
+   "icon": "📘",
+   "color": "#475569",
+   "desc": "",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "تشريح الجهاز الكهربائي للقلب وما هو ECG",
+     "date": "2026-12-14",
+     "file": "01.html",
+     "sig": "1797271059000"
+    }
+   ]
+  },
+  {
+   "id": "xba72bf",
+   "title": "فن الغموض",
+   "icon": "📘",
+   "color": "#475569",
+   "desc": "",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "ما هو الغموض الصحي؟ (الأساس + تقييم ذاتي)",
+     "date": "2026-12-13",
+     "file": "01.html",
+     "sig": "1797184589000"
     }
    ]
   }

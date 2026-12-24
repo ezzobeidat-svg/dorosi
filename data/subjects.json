@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:06:35.206Z",
+ "updated": "2026-12-24T03:25:27.515Z",
  "subjects": [
   {
    "id": "philosophy",
@@ -34,7 +34,7 @@
      "title": "أنكسيمانس وفيثاغورس: من «الهواء» إلى «العدد»",
      "date": "2026-11-11",
      "file": "04.html",
-     "sig": "1a1c9259f5ee1fe0"
+     "sig": "1794376044000"
     },
     {
      "n": 5,
@@ -76,7 +76,7 @@
      "title": "سقراط: «اعرف نفسك» ومنهج السؤال",
      "date": "2026-12-23",
      "file": "10.html",
-     "sig": "1a2a16e1777e8d02"
+     "sig": "1798004672000"
     }
    ]
   },
@@ -106,7 +106,7 @@
      "title": "الثورة الزراعية",
      "date": "2026-11-07",
      "file": "03.html",
-     "sig": "1a1b44c8cef52b69"
+     "sig": "1794026277000"
     },
     {
      "n": 4,
@@ -283,7 +283,7 @@
      "title": "משא ומתן רב-צדדי: קואליציות, סדר שיחות וכללי החלטה",
      "date": "2026-11-09",
      "file": "18.html",
-     "sig": "1a1bf5c52fc7686d"
+     "sig": "1794211857000"
     },
     {
      "n": 19,
@@ -325,7 +325,7 @@
      "title": "משא ומתן עם אנשים \"קשים\"",
      "date": "2026-12-21",
      "file": "24.html",
-     "sig": "1a2979d5b50f55fe,1a2979d5f131d962,1a2979d59ce78d58,1a2979d61e062b22"
+     "sig": "1797839998000,1797839999000,1797840000000,1797840000000"
     }
    ]
   },
@@ -527,7 +527,7 @@
      "title": "אתיקה מקצועית ודיני מקרקעין",
      "date": "2026-11-12",
      "file": "03.html",
-     "sig": "1a1d0743f21a54be"
+     "sig": "1794498639000"
     },
     {
      "n": 4,
@@ -648,49 +648,49 @@
      "title": "NCLEX: Post-thyroidectomy hypocalcemia (NGN highlight) · CSMLS: FMH & RhIG dose",
      "date": "2026-11-07",
      "file": "012.html",
-     "sig": "1a1b44f9d8a5677d"
+     "sig": "1794026477000"
     },
     {
      "n": 13,
      "title": "NCLEX: Safe restraint application · CSMLS: PAS-diastase QC failure",
      "date": "2026-11-08",
      "file": "013.html",
-     "sig": "1a1b975344ff7672"
+     "sig": "1794112827000"
     },
     {
      "n": 14,
      "title": "NCLEX: Psychosocial – Alcohol Withdrawal · CSMLS: QC – Westgard R-4s",
      "date": "2026-11-09",
      "file": "014.html",
-     "sig": "1a1be9ca5f39c751"
+     "sig": "1794199297000"
     },
     {
      "n": 15,
      "title": "NCLEX: Basic Care & Comfort (Bow-Tie – Urinary Retention) · CSMLS: Hematology (EDTA Platelet Clumping)",
      "date": "2026-11-10",
      "file": "015.html",
-     "sig": "1a1c3c36b3dc2b2c"
+     "sig": "1794285723000"
     },
     {
      "n": 16,
      "title": "NCLEX: Digoxin toxicity · CSMLS: Acute hemolytic transfusion reaction",
      "date": "2026-11-11",
      "file": "016.html",
-     "sig": "1a1c8ea18657b907"
+     "sig": "1794372146000"
     },
     {
      "n": 17,
      "title": "NCLEX: Health Promotion (infant development) · CSMLS: Pre-analytical (EDTA contamination)",
      "date": "2026-11-12",
      "file": "017.html",
-     "sig": "1a1ce104d68470e0"
+     "sig": "1794458536000"
     },
     {
      "n": 18,
      "title": "NCLEX: CTAS Triage (Mgmt of Care, NGN Matrix) · CSMLS: Irradiated Component Selection",
      "date": "2026-11-13",
      "file": "018.html",
-     "sig": "1a1d3375b01d84f3"
+     "sig": "1794544981000"
     },
     {
      "n": 19,
@@ -956,7 +956,7 @@
      "title": "NCLEX: Fecal Impaction & Overflow Diarrhea · CSMLS: Falsely Low HbA1c in Hemolysis",
      "date": "2026-12-21",
      "file": "056.html",
-     "sig": "1a296e65e60bb6d9"
+     "sig": "1797828007000"
     },
     {
      "n": 57,
@@ -970,7 +970,7 @@
      "title": "NCLEX: Serotonin syndrome (Pharm, NGN bow-tie) · CSMLS: IHC endogenous biotin (Histotech)",
      "date": "2026-12-23",
      "file": "058.html",
-     "sig": "1a2a1337747ae6b8"
+     "sig": "1798000831000"
     }
    ]
   },
@@ -1037,7 +1037,7 @@
      "title": "فترة الخطوبة: أسئلة يجب طرحها قبل الزواج",
      "date": "2026-12-22",
      "file": "05.html",
-     "sig": "1a29edb43cd09d4b"
+     "sig": "1797961495000"
     }
    ]
   },
@@ -1067,14 +1067,14 @@
      "title": "أساسيات المنظور: نقطة تلاشٍ واحدة ونقطتان",
      "date": "2026-11-06",
      "file": "03.html",
-     "sig": "1a1af9831db3b980"
+     "sig": "1793947347000"
     },
     {
      "n": 4,
      "title": "القيم: سلّم الدرجات والتهشير",
      "date": "2026-11-13",
      "file": "04.html",
-     "sig": "1a1d3a5918575f79"
+     "sig": "1794552203000"
     },
     {
      "n": 5,
@@ -1133,6 +1133,71 @@
      "date": "2026-12-15",
      "file": "02.html",
      "sig": "1797318246000"
+    }
+   ]
+  },
+  {
+   "id": "jung",
+   "title": "كارل يونغ",
+   "icon": "🧠",
+   "color": "#a21caf",
+   "desc": "سلسلة من 8 دروس – الفكر والتاريخ والمقولات الموثّقة",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "الطفولة والنشأة – «الشخصيتان»",
+     "date": "2026-12-10",
+     "file": "01.html",
+     "sig": "jung-series-2026-12-10"
+    },
+    {
+     "n": 2,
+     "title": "بورغهولزلي – تجربة التداعي واكتشاف «العُقدة»",
+     "date": "2026-12-10",
+     "file": "02.html",
+     "sig": "jung-series-2026-12-10"
+    },
+    {
+     "n": 3,
+     "title": "فرويد ويونغ – الصداقة الكبرى والقطيعة",
+     "date": "2026-12-10",
+     "file": "03.html",
+     "sig": "jung-series-2026-12-10"
+    },
+    {
+     "n": 4,
+     "title": "«المواجهة مع اللاوعي» والكتاب الأحمر",
+     "date": "2026-12-10",
+     "file": "04.html",
+     "sig": "jung-series-2026-12-10"
+    },
+    {
+     "n": 5,
+     "title": "خريطة النفس – اللاوعي الجمعي والنماذج الأولية والقناع والظل",
+     "date": "2026-12-10",
+     "file": "05.html",
+     "sig": "jung-series-2026-12-10"
+    },
+    {
+     "n": 6,
+     "title": "الأنماط النفسية – الانطواء والانبساط، ومن أين جاء MBTI",
+     "date": "2026-12-10",
+     "file": "06.html",
+     "sig": "jung-series-2026-12-10"
+    },
+    {
+     "n": 7,
+     "title": "التفرّد ومراحل الحياة، الدين، والتزامن",
+     "date": "2026-12-10",
+     "file": "07.html",
+     "sig": "jung-series-2026-12-10"
+    },
+    {
+     "n": 8,
+     "title": "الجدل والنقد والإرث",
+     "date": "2026-12-10",
+     "file": "08.html",
+     "sig": "jung-series-2026-12-10"
     }
    ]
   },
@@ -1204,28 +1269,28 @@
      "title": "ترايفلوبيرازين (Trifluoperazine)",
      "date": "2026-12-20",
      "file": "09.html",
-     "sig": "1a293345343c99e6"
+     "sig": "1797766007000"
     },
     {
      "n": 10,
      "title": "زوكلوبنتيكسول (Zuclopenthixol / Clopixol)",
      "date": "2026-12-21",
      "file": "10.html",
-     "sig": "1a2985ae8498ee9c"
+     "sig": "1797852422000"
     },
     {
      "n": 11,
      "title": "فلوبنتيكسول (Flupentixol)",
      "date": "2026-12-22",
      "file": "11.html",
-     "sig": "1a29d8192593708f"
+     "sig": "1797938841000"
     },
     {
      "n": 12,
      "title": "سولبيريد (Sulpiride / Modal)",
      "date": "2026-12-23",
      "file": "12.html",
-     "sig": "1a2a2a8ebc49584d"
+     "sig": "1798025305000"
     }
    ]
   },
@@ -1311,7 +1376,7 @@
      "title": "Present Perfect (المضارع التامّ)",
      "date": "2026-12-21",
      "file": "11.html",
-     "sig": "1a2971906b46677b"
+     "sig": "1797831327000"
     },
     {
      "n": 12,
@@ -1325,95 +1390,7 @@
      "title": "Present Perfect Continuous (المضارع التام المستمر)",
      "date": "2026-12-23",
      "file": "13.html",
-     "sig": "1a2a1659f8805f08"
-    }
-   ]
-  },
-  {
-   "id": "xba72bf",
-   "title": "فن الغموض",
-   "icon": "📘",
-   "color": "#475569",
-   "desc": "",
-   "lessons": [
-    {
-     "n": 1,
-     "title": "ما هو الغموض الصحي؟ (الأساس + تقييم ذاتي)",
-     "date": "2026-12-13",
-     "file": "01.html",
-     "sig": "1797184589000"
-    },
-    {
-     "n": 2,
-     "title": "علم الفضول: فجوة المعلومات",
-     "date": "2026-12-20",
-     "file": "02.html",
-     "sig": "1a294968ab792cc3"
-    }
-   ]
-  },
-  {
-   "id": "jung",
-   "title": "كارل يونغ",
-   "icon": "🧠",
-   "color": "#a21caf",
-   "desc": "سلسلة من 8 دروس – الفكر والتاريخ والمقولات الموثّقة",
-   "lessons": [
-    {
-     "n": 1,
-     "title": "الطفولة والنشأة – «الشخصيتان»",
-     "date": "2026-12-10",
-     "file": "01.html",
-     "sig": "jung-series-2026-12-10"
-    },
-    {
-     "n": 2,
-     "title": "بورغهولزلي – تجربة التداعي واكتشاف «العُقدة»",
-     "date": "2026-12-10",
-     "file": "02.html",
-     "sig": "jung-series-2026-12-10"
-    },
-    {
-     "n": 3,
-     "title": "فرويد ويونغ – الصداقة الكبرى والقطيعة",
-     "date": "2026-12-10",
-     "file": "03.html",
-     "sig": "jung-series-2026-12-10"
-    },
-    {
-     "n": 4,
-     "title": "«المواجهة مع اللاوعي» والكتاب الأحمر",
-     "date": "2026-12-10",
-     "file": "04.html",
-     "sig": "jung-series-2026-12-10"
-    },
-    {
-     "n": 5,
-     "title": "خريطة النفس – اللاوعي الجمعي والنماذج الأولية والقناع والظل",
-     "date": "2026-12-10",
-     "file": "05.html",
-     "sig": "jung-series-2026-12-10"
-    },
-    {
-     "n": 6,
-     "title": "الأنماط النفسية – الانطواء والانبساط، ومن أين جاء MBTI",
-     "date": "2026-12-10",
-     "file": "06.html",
-     "sig": "jung-series-2026-12-10"
-    },
-    {
-     "n": 7,
-     "title": "التفرّد ومراحل الحياة، الدين، والتزامن",
-     "date": "2026-12-10",
-     "file": "07.html",
-     "sig": "jung-series-2026-12-10"
-    },
-    {
-     "n": 8,
-     "title": "الجدل والنقد والإرث",
-     "date": "2026-12-10",
-     "file": "08.html",
-     "sig": "jung-series-2026-12-10"
+     "sig": "1798004119000"
     }
    ]
   },
@@ -1437,6 +1414,29 @@
      "date": "2026-12-21",
      "file": "02.html",
      "sig": "1797875632000"
+    }
+   ]
+  },
+  {
+   "id": "xba72bf",
+   "title": "فن الغموض",
+   "icon": "📘",
+   "color": "#475569",
+   "desc": "",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "ما هو الغموض الصحي؟ (الأساس + تقييم ذاتي)",
+     "date": "2026-12-13",
+     "file": "01.html",
+     "sig": "1797184589000"
+    },
+    {
+     "n": 2,
+     "title": "علم الفضول: فجوة المعلومات",
+     "date": "2026-12-20",
+     "file": "02.html",
+     "sig": "1797789222000"
     }
    ]
   },
